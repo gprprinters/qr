@@ -7,6 +7,7 @@ This repository hosts personal Linktree-style bio pages for various customers, o
 | Client / Organization | File | Live GitHub Pages URL |
 | :--- | :--- | :--- |
 | **BPT Church, Malavilai** (ஆதி பெந்தெகொஸ்தே சத்திய சபை) | [`bptcchurch.html`](bptcchurch.html) | `https://gprprinters.github.io/qr/bptcchurch.html` (or [`bptchurch.html`](bptchurch.html)) |
+| **Zion Furniture & Electronics** (Tirunelveli & Palani) | [`zionfurniture.html`](zionfurniture.html) | `https://gprprinters.github.io/qr/zionfurniture.html` |
 
 ---
 

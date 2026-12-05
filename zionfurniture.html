@@ -1,0 +1,1518 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Zion Furniture & Electronics | Tirunelveli & Palani</title>
+
+  <!-- Meta SEO & Apple Mobile Web App -->
+  <meta name="description" content="Zion Furniture and Electronics — Affordable furniture and electronics showroom featuring home appliances and quality furnishings in Tirunelveli & Palani.">
+  <meta name="theme-color" content="#f2f2f7">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta property="og:title" content="Zion Furniture & Electronics | Tirunelveli & Palani">
+  <meta property="og:description" content="Affordable furniture and electronics showroom featuring home appliances and quality furnishings.">
+  <meta property="og:image" content="zion_furniture_logo.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon & Apple Touch Icon -->
+  <link rel="icon" type="image/jpeg" href="zion_furniture_logo.jpg">
+  <link rel="apple-touch-icon" href="zion_furniture_logo.jpg">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       APPLE HIG DESIGN SYSTEM — ZION FURNITURE & ELECTRONICS EDITION
+       ========================================================================== */
+    :root, [data-theme="light"] {
+      --ios-bg: #f2f2f7;
+      --ios-bg-overlay: linear-gradient(180deg, rgba(255, 255, 255, 0.45) 0%, rgba(242, 242, 247, 0.68) 100%);
+      --bg-watermark-opacity: 0.20;
+
+      /* Apple Frosted Glass */
+      --card-bg: rgba(255, 255, 255, 0.78);
+      --card-border: rgba(255, 255, 255, 0.88);
+      --card-inner-shine: inset 0 1px 1px 0 rgba(255, 255, 255, 0.95);
+      --card-hover-bg: rgba(255, 255, 255, 0.94);
+      --card-hover-border: rgba(220, 38, 38, 0.35);
+
+      /* Brand & Typography */
+      --text-primary: #1c1c1e;
+      --text-secondary: #5c5c60;
+      --text-tertiary: #8e8e93;
+      --brand-red: #c81e24;
+      --brand-red-light: #ef4444;
+      --brand-gold: #b45309;
+      --ios-accent: #c81e24;
+
+      /* Pills & Segmented Control */
+      --pill-bg: rgba(255, 255, 255, 0.84);
+      --pill-border: rgba(255, 255, 255, 0.92);
+      --pill-text: #1c1c1e;
+      --seg-bg: rgba(118, 118, 128, 0.14);
+      --seg-active-bg: #ffffff;
+      --seg-active-shadow: 0 3px 8px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.06);
+
+      /* Shadows */
+      --shadow-apple-card: 0 4px 20px -2px rgba(0, 0, 0, 0.06), 0 2px 6px -1px rgba(0, 0, 0, 0.04);
+      --shadow-apple-card-hover: 0 12px 30px -4px rgba(0, 0, 0, 0.1), 0 4px 10px -2px rgba(0, 0, 0, 0.06);
+      --shadow-pill: 0 2px 8px rgba(0, 0, 0, 0.06);
+
+      /* Footer (GPR) */
+      --footer-bg: rgba(255, 255, 255, 0.88);
+      --footer-border: rgba(217, 119, 6, 0.35);
+      --gpr-glow: #d97706;
+      --gpr-shadow: 0 4px 20px rgba(217, 119, 6, 0.22);
+      --map-border: rgba(255, 255, 255, 0.85);
+    }
+
+    [data-theme="dark"] {
+      --ios-bg: #000000;
+      --ios-bg-overlay: linear-gradient(180deg, rgba(18, 18, 22, 0.62) 0%, rgba(10, 10, 12, 0.82) 100%);
+      --bg-watermark-opacity: 0.18;
+
+      --card-bg: rgba(28, 28, 30, 0.74);
+      --card-border: rgba(255, 255, 255, 0.14);
+      --card-inner-shine: inset 0 1px 1px 0 rgba(255, 255, 255, 0.18);
+      --card-hover-bg: rgba(44, 44, 46, 0.88);
+      --card-hover-border: rgba(239, 68, 68, 0.45);
+
+      --text-primary: #f2f2f7;
+      --text-secondary: #aeaeb2;
+      --text-tertiary: #8e8e93;
+      --brand-red: #ef4444;
+      --brand-red-light: #f87171;
+      --brand-gold: #fbbf24;
+      --ios-accent: #ef4444;
+
+      --pill-bg: rgba(44, 44, 46, 0.8);
+      --pill-border: rgba(255, 255, 255, 0.15);
+      --pill-text: #f2f2f7;
+      --seg-bg: rgba(118, 118, 128, 0.28);
+      --seg-active-bg: rgba(99, 99, 102, 0.72);
+      --seg-active-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+
+      --shadow-apple-card: 0 8px 32px 0 rgba(0, 0, 0, 0.45);
+      --shadow-apple-card-hover: 0 16px 42px 0 rgba(0, 0, 0, 0.6);
+      --shadow-pill: 0 4px 12px rgba(0, 0, 0, 0.35);
+
+      --footer-bg: rgba(28, 28, 30, 0.84);
+      --footer-border: rgba(245, 158, 11, 0.35);
+      --gpr-glow: #fbbf24;
+      --gpr-shadow: 0 4px 25px rgba(245, 158, 11, 0.35);
+      --map-border: rgba(255, 255, 255, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", "Plus Jakarta Sans", sans-serif;
+      background-color: var(--ios-bg);
+      background-image: var(--ios-bg-overlay);
+      background-attachment: fixed;
+      color: var(--text-primary);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: max(20px, env(safe-area-inset-top)) 16px max(36px, env(safe-area-inset-bottom));
+      line-height: 1.45;
+      position: relative;
+      transition: background-color 0.35s cubic-bezier(0.16, 1, 0.3, 1), color 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Fixed Showroom Watermark Background */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: url('zion_bg.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      opacity: var(--bg-watermark-opacity);
+      pointer-events: none;
+      z-index: -1;
+      filter: contrast(1.04);
+      transition: opacity 0.35s ease;
+    }
+
+    .tamil-text {
+      font-family: 'Noto Sans Tamil', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 460px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ==========================================================================
+       TOP UTILITY BAR
+       ========================================================================== */
+    .top-utility-bar {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .apple-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--pill-text);
+      background: var(--pill-bg);
+      border: 1px solid var(--pill-border);
+      border-radius: 9999px;
+      cursor: pointer;
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      box-shadow: var(--shadow-pill);
+      transition: transform 0.15s cubic-bezier(0.25, 1, 0.5, 1), background 0.2s ease;
+      text-decoration: none;
+      user-select: none;
+    }
+
+    .apple-pill-btn:hover { transform: scale(1.03); }
+    .apple-pill-btn:active { transform: scale(0.96); }
+    .apple-pill-btn svg { width: 15px; height: 15px; flex-shrink: 0; }
+
+    .theme-icon-sun { display: none; }
+    .theme-icon-moon { display: block; }
+    [data-theme="dark"] .theme-icon-sun { display: block; }
+    [data-theme="dark"] .theme-icon-moon { display: none; }
+
+    /* ==========================================================================
+       PROFILE HEADER (Wide Apple Squircle Logo Frame)
+       ========================================================================== */
+    .profile-header {
+      text-align: center;
+      margin-bottom: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .logo-card-wrap {
+      position: relative;
+      background: #ffffff;
+      padding: 10px 14px;
+      border-radius: 22px;
+      box-shadow: 0 10px 28px -4px rgba(0, 0, 0, 0.16), 0 0 0 1px rgba(255, 255, 255, 0.8);
+      margin-bottom: 14px;
+      max-width: 310px;
+      width: 100%;
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .logo-card-wrap:hover {
+      transform: scale(1.02);
+    }
+
+    .logo-banner-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      object-fit: contain;
+    }
+
+    .verified-seal {
+      position: absolute;
+      bottom: -8px;
+      right: -8px;
+      background: #ffffff;
+      border-radius: 50%;
+      width: 28px;
+      height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.22);
+    }
+
+    [data-theme="dark"] .verified-seal { background: #1c1c1e; }
+    .verified-seal svg { width: 22px; height: 22px; fill: #007aff; }
+
+    .brand-title-en {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--text-primary);
+      margin-bottom: 3px;
+      line-height: 1.25;
+    }
+
+    .brand-title-ta {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--brand-red);
+      margin-bottom: 6px;
+      line-height: 1.35;
+    }
+
+    .brand-tagline {
+      font-size: 13px;
+      color: var(--text-secondary);
+      font-weight: 500;
+      max-width: 380px;
+      margin-bottom: 10px;
+      line-height: 1.45;
+    }
+
+    .status-pills-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .status-pill-open {
+      background: rgba(52, 199, 89, 0.14);
+      border: 1px solid rgba(52, 199, 89, 0.35);
+      color: #15803d;
+    }
+
+    [data-theme="dark"] .status-pill-open {
+      color: #4ade80;
+      background: rgba(52, 199, 89, 0.18);
+    }
+
+    .status-pill-closed {
+      background: rgba(239, 68, 68, 0.14);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      color: #b91c1c;
+    }
+
+    [data-theme="dark"] .status-pill-closed {
+      color: #f87171;
+    }
+
+    .status-pill-branch {
+      background: rgba(200, 30, 36, 0.10);
+      border: 1px solid rgba(200, 30, 36, 0.25);
+      color: var(--brand-red);
+    }
+
+    .tag-dot {
+      width: 7px;
+      height: 7px;
+      background-color: #22c55e;
+      border-radius: 50%;
+      box-shadow: 0 0 8px #22c55e;
+      animation: pulse 2.2s infinite ease-in-out;
+    }
+
+    .tag-dot.closed {
+      background-color: #ef4444;
+      box-shadow: 0 0 8px #ef4444;
+      animation: none;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(0.95); opacity: 0.8; }
+      50% { transform: scale(1.25); opacity: 1; }
+    }
+
+    /* ==========================================================================
+       QUICK ACTIONS (4-Button Apple Control Center Squircles)
+       ========================================================================== */
+    .quick-actions-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      width: 100%;
+      margin-bottom: 22px;
+    }
+
+    .quick-widget {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 7px;
+      padding: 13px 4px 11px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      box-shadow: var(--shadow-apple-card), var(--card-inner-shine);
+      transition: transform 0.15s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.2s ease;
+      user-select: none;
+    }
+
+    .quick-widget:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-apple-card-hover), var(--card-inner-shine);
+    }
+
+    .quick-widget:active { transform: scale(0.94); }
+
+    .widget-icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      transition: transform 0.2s ease;
+    }
+
+    .quick-widget:hover .widget-icon-box { transform: scale(1.06); }
+    .widget-icon-box svg { width: 21px; height: 21px; stroke-width: 2.2; }
+
+    .widget-icon-call { background: linear-gradient(180deg, #34d399 0%, #10b981 100%); }
+    .widget-icon-wa { background: linear-gradient(180deg, #2dd4bf 0%, #059669 100%); }
+    .widget-icon-nav { background: linear-gradient(180deg, #f87171 0%, #dc2626 100%); }
+    .widget-icon-cat { background: linear-gradient(180deg, #fbbf24 0%, #d97706 100%); }
+
+    /* ==========================================================================
+       SECTION HEADERS
+       ========================================================================== */
+    .section-title {
+      width: 100%;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-tertiary);
+      margin: 10px 0 10px 6px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--card-border);
+      opacity: 0.7;
+    }
+
+    /* ==========================================================================
+       APPLE FROSTED LINK CARDS (Direct Branch Contacts & Social)
+       ========================================================================== */
+    .links-group {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .apple-link-card {
+      display: flex;
+      align-items: center;
+      padding: 13px 16px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 22px;
+      text-decoration: none;
+      color: var(--text-primary);
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      box-shadow: var(--shadow-apple-card), var(--card-inner-shine);
+      transition: transform 0.16s cubic-bezier(0.25, 1, 0.5, 1), background 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      user-select: none;
+    }
+
+    .apple-link-card:hover {
+      transform: translateY(-2px) scale(1.008);
+      background: var(--card-hover-bg);
+      border-color: var(--card-hover-border);
+      box-shadow: var(--shadow-apple-card-hover), var(--card-inner-shine);
+    }
+
+    .apple-link-card:active { transform: scale(0.975); }
+
+    .apple-app-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-right: 14px;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15), inset 0 1px 1px rgba(255, 255, 255, 0.35);
+      transition: transform 0.2s ease;
+    }
+
+    .apple-link-card:hover .apple-app-icon { transform: scale(1.06); }
+    .apple-app-icon svg { width: 23px; height: 23px; }
+
+    .icon-tirunelveli { background: linear-gradient(180deg, #ef4444 0%, #b91c1c 100%); }
+    .icon-palani { background: linear-gradient(180deg, #f59e0b 0%, #b45309 100%); }
+    .icon-whatsapp-app { background: linear-gradient(180deg, #34d399 0%, #059669 100%); }
+    .icon-instagram-app { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+    .icon-facebook-app { background: linear-gradient(180deg, #3b82f6 0%, #1d4ed8 100%); }
+
+    .link-info {
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .link-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .link-subtitle {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      margin-top: 1px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .apple-chevron {
+      color: var(--text-tertiary);
+      flex-shrink: 0;
+      margin-left: 10px;
+      display: flex;
+      align-items: center;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .apple-link-card:hover .apple-chevron {
+      transform: translateX(3px);
+      color: var(--brand-red);
+    }
+
+    .apple-chevron svg { width: 18px; height: 18px; }
+
+    /* ==========================================================================
+       SHOWROOM TRUST HIGHLIGHTS (Compact Apple Glass Strip)
+       ========================================================================== */
+    .trust-pills-wrap {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .trust-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-primary);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: var(--shadow-pill), var(--card-inner-shine);
+    }
+
+    .trust-pill svg {
+      width: 14px;
+      height: 14px;
+      color: var(--brand-red);
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       PRODUCT CATEGORIES (2-Column 1-Tap WhatsApp Inquiry Grid)
+       ========================================================================== */
+    .category-grid {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 11px;
+      margin-bottom: 24px;
+    }
+
+    .category-card {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 14px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      text-decoration: none;
+      color: var(--text-primary);
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      box-shadow: var(--shadow-apple-card), var(--card-inner-shine);
+      transition: transform 0.16s cubic-bezier(0.25, 1, 0.5, 1), background 0.2s ease, border-color 0.2s ease;
+      user-select: none;
+    }
+
+    .category-card:hover {
+      transform: translateY(-2px);
+      background: var(--card-hover-bg);
+      border-color: var(--card-hover-border);
+      box-shadow: var(--shadow-apple-card-hover), var(--card-inner-shine);
+    }
+
+    .category-card:active { transform: scale(0.96); }
+
+    .cat-top-row {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .cat-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    }
+
+    .cat-icon svg { width: 19px; height: 19px; }
+
+    .cat-wa-badge {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #059669;
+      background: rgba(16, 185, 129, 0.14);
+      padding: 2px 8px;
+      border-radius: 9999px;
+    }
+
+    [data-theme="dark"] .cat-wa-badge { color: #34d399; }
+
+    .cat-title {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      line-height: 1.25;
+    }
+
+    .cat-desc {
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      line-height: 1.3;
+    }
+
+    .cat-sofa { background: linear-gradient(180deg, #ef4444 0%, #b91c1c 100%); }
+    .cat-bed { background: linear-gradient(180deg, #f59e0b 0%, #b45309 100%); }
+    .cat-dining { background: linear-gradient(180deg, #8b5cf6 0%, #6d28d9 100%); }
+    .cat-tv { background: linear-gradient(180deg, #3b82f6 0%, #1d4ed8 100%); }
+    .cat-fridge { background: linear-gradient(180deg, #06b6d4 0%, #0e7490 100%); }
+    .cat-ac { background: linear-gradient(180deg, #10b981 0%, #047857 100%); }
+
+    /* ==========================================================================
+       SHOWROOM LOCATION CARD + APPLE SEGMENTED BRANCH SWITCHER
+       ========================================================================== */
+    .address-card {
+      width: 100%;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 18px;
+      margin-bottom: 26px;
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      box-shadow: var(--shadow-apple-card), var(--card-inner-shine);
+    }
+
+    /* Apple iOS Segmented Control */
+    .segmented-control {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--seg-bg);
+      padding: 3px;
+      border-radius: 14px;
+      margin-bottom: 16px;
+    }
+
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 10px;
+      border-radius: 11px;
+      cursor: pointer;
+      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .seg-btn.active {
+      background: var(--seg-active-bg);
+      color: var(--text-primary);
+      font-weight: 700;
+      box-shadow: var(--seg-active-shadow);
+    }
+
+    .address-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .address-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(180deg, #f87171 0%, #c81e24 100%);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 10px rgba(200, 30, 36, 0.25);
+    }
+
+    .address-heading {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .address-phone-sub {
+      font-size: 12.5px;
+      color: var(--brand-red);
+      font-weight: 600;
+    }
+
+    .address-body-en {
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+
+    .map-embed-container {
+      width: 100%;
+      height: 195px;
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 14px;
+      border: 1px solid var(--map-border);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+      background: #e5e5ea;
+    }
+
+    .map-embed-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .address-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .apple-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 11px 14px;
+      border-radius: 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.15s cubic-bezier(0.25, 1, 0.5, 1), filter 0.2s ease;
+      user-select: none;
+    }
+
+    .apple-btn:active { transform: scale(0.96); }
+
+    .apple-btn-primary {
+      background: linear-gradient(180deg, #dc2626 0%, #b91c1c 100%);
+      color: #ffffff;
+      border: none;
+      box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+    }
+
+    .apple-btn-primary:hover { filter: brightness(1.06); }
+
+    .apple-btn-secondary {
+      background: var(--pill-bg);
+      color: var(--text-primary);
+      border: 1px solid var(--card-border);
+    }
+
+    .apple-btn-secondary:hover { background: var(--card-hover-bg); }
+    .apple-btn svg { width: 16px; height: 16px; }
+
+    /* ==========================================================================
+       FOOTER: POWERED BY G.P.R OFFSET PRINTERS
+       ========================================================================== */
+    footer {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-top: 8px;
+      text-align: center;
+    }
+
+    .gpr-apple-card {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      padding: 13px 24px;
+      border-radius: 24px;
+      background: var(--footer-bg);
+      border: 1px solid var(--footer-border);
+      text-decoration: none;
+      box-shadow: var(--gpr-shadow), var(--card-inner-shine);
+      transition: transform 0.16s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      user-select: none;
+    }
+
+    .gpr-apple-card:hover {
+      transform: translateY(-2px) scale(1.02);
+      border-color: var(--gpr-glow);
+      box-shadow: 0 8px 30px rgba(217, 119, 6, 0.38), var(--card-inner-shine);
+    }
+
+    .gpr-apple-card:active { transform: scale(0.97); }
+
+    .gpr-powered-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .gpr-brand-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .gpr-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      object-fit: contain;
+      flex-shrink: 0;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.18));
+    }
+
+    .gpr-brand-name {
+      color: var(--gpr-glow);
+      font-size: 14.5px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      text-shadow: 0 0 10px rgba(217, 119, 6, 0.35);
+    }
+
+    .gpr-ext-icon {
+      width: 14px;
+      height: 14px;
+      color: var(--gpr-glow);
+      opacity: 0.85;
+      flex-shrink: 0;
+    }
+
+    .footer-tagline {
+      font-size: 11.5px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+      margin-top: 10px;
+      max-width: 440px;
+      padding: 0 12px;
+      font-weight: 500;
+      opacity: 0.95;
+    }
+
+    /* Apple Toast */
+    .apple-toast {
+      position: fixed;
+      bottom: max(24px, env(safe-area-inset-bottom));
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: rgba(28, 28, 30, 0.94);
+      color: #ffffff;
+      padding: 10px 20px;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+      font-size: 13.5px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      opacity: 0;
+      pointer-events: none;
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      z-index: 9999;
+    }
+
+    .apple-toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    .apple-toast svg { width: 16px; height: 16px; fill: #34c759; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Top Utility Bar -->
+    <div class="top-utility-bar">
+      <button class="apple-pill-btn" id="themeToggleBtn" aria-label="Toggle Day and Night mode">
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <span id="themeToggleLabel">Dark</span>
+      </button>
+
+      <button class="apple-pill-btn" id="shareBtn" aria-label="Share this page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="18" cy="5" r="3"></circle>
+          <circle cx="6" cy="12" r="3"></circle>
+          <circle cx="18" cy="19" r="3"></circle>
+          <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+          <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+        </svg>
+        <span>Share</span>
+      </button>
+    </div>
+
+    <!-- Profile Header -->
+    <header class="profile-header">
+      <div class="logo-card-wrap">
+        <img class="logo-banner-img" src="zion_furniture_logo.jpg" alt="Zion Furniture and Electronics Official Logo">
+        <div class="verified-seal" title="Verified Showroom">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+          </svg>
+        </div>
+      </div>
+
+      <h1 class="brand-title-en">Zion Furniture & Electronics</h1>
+      <h2 class="brand-title-ta tamil-text">சீயோன் பர்னிச்சர் & எலக்ட்ரானிக்ஸ்</h2>
+      <p class="brand-tagline">Affordable furniture and electronics showroom featuring home appliances and quality furnishings.</p>
+
+      <div class="status-pills-row">
+        <div class="status-pill status-pill-open" id="storeStatusPill">
+          <span class="tag-dot" id="storeStatusDot"></span>
+          <span id="storeStatusText">Open • 9:30 AM – 9:00 PM</span>
+        </div>
+        <div class="status-pill status-pill-branch">
+          <span>Tirunelveli & Palani</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Top Quick Action Bar (Call, WhatsApp, Maps, Catalog) -->
+    <div class="quick-actions-grid">
+      <a href="tel:+918220225555" id="quickCallBtn" class="quick-widget" aria-label="Call Showroom">
+        <div class="widget-icon-box widget-icon-call">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </div>
+        <span>Call</span>
+      </a>
+
+      <a href="https://wa.me/918220225555?text=Hi%20Zion%20Furniture%20%26%20Electronics%2C%20I%20would%20like%20to%20enquire%20about%20products." id="quickWaBtn" target="_blank" rel="noopener noreferrer" class="quick-widget" aria-label="WhatsApp Enquiry">
+        <div class="widget-icon-box widget-icon-wa">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M9.04 7.53C8.86 7.53 8.56 7.6 8.31 7.87C8.06 8.14 7.35 8.8 7.35 10.15C7.35 11.5 8.33 12.8 8.47 12.98C8.61 13.16 10.37 15.88 13.1 16.94C15.37 17.82 15.83 17.65 16.32 17.6C16.81 17.55 17.91 16.94 18.14 16.3C18.37 15.66 18.37 15.11 18.3 15C18.23 14.89 18.05 14.82 17.78 14.69C17.51 14.55 16.19 13.9 15.94 13.81C15.69 13.72 15.51 13.68 15.33 13.95C15.15 14.22 14.64 14.82 14.48 15C14.33 15.19 14.17 15.21 13.9 15.08C13.63 14.94 12.76 14.66 11.72 13.74C10.91 13.02 10.36 12.13 10.2 11.86C10.04 11.59 10.18 11.44 10.32 11.31C10.45 11.18 10.6 10.98 10.74 10.82C10.88 10.66 10.93 10.54 11.02 10.36C11.11 10.18 11.07 10.02 11 9.89C10.93 9.76 10.37 8.39 10.14 7.84C9.92 7.31 9.69 7.38 9.53 7.37L9.04 7.53Z"/>
+          </svg>
+        </div>
+        <span>WhatsApp</span>
+      </a>
+
+      <a href="https://maps.app.goo.gl/1RvLyggrqHN2zVs86" id="quickMapBtn" target="_blank" rel="noopener noreferrer" class="quick-widget" aria-label="Showroom Directions">
+        <div class="widget-icon-box widget-icon-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+          </svg>
+        </div>
+        <span>Maps</span>
+      </a>
+
+      <a href="#categories" class="quick-widget" aria-label="Browse Categories">
+        <div class="widget-icon-box widget-icon-cat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+            <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+          </svg>
+        </div>
+        <span>Products</span>
+      </a>
+    </div>
+
+    <!-- Direct Branch Contact Links (Important Top Section) -->
+    <div class="section-title">Direct Showroom Contact</div>
+    <div class="links-group">
+      <!-- Tirunelveli Call & WhatsApp -->
+      <a href="tel:+918220225555" class="apple-link-card">
+        <div class="apple-app-icon icon-tirunelveli">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">Tirunelveli Showroom • 082202 25555</span>
+          <span class="link-subtitle">Tiruchendur Main Rd, Palayamkottai • Tap to Call</span>
+        </div>
+        <div class="apple-chevron">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </a>
+
+      <!-- Palani Call -->
+      <a href="tel:+919787299508" class="apple-link-card">
+        <div class="apple-app-icon icon-palani">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">Palani Showroom • 097872 99508</span>
+          <span class="link-subtitle">Laxmipuram, Sivagiripatti, Palani • Tap to Call</span>
+        </div>
+        <div class="apple-chevron">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </a>
+
+      <!-- WhatsApp Direct -->
+      <a href="https://wa.me/918220225555?text=Hello%20Zion%20Furniture%20%26%20Electronics%2C%20I%20would%20like%20to%20know%20about%20offers%20and%20prices." target="_blank" rel="noopener noreferrer" class="apple-link-card">
+        <div class="apple-app-icon icon-whatsapp-app">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M9.04 7.53C8.86 7.53 8.56 7.6 8.31 7.87C8.06 8.14 7.35 8.8 7.35 10.15C7.35 11.5 8.33 12.8 8.47 12.98C8.61 13.16 10.37 15.88 13.1 16.94C15.37 17.82 15.83 17.65 16.32 17.6C16.81 17.55 17.91 16.94 18.14 16.3C18.37 15.66 18.37 15.11 18.3 15C18.23 14.89 18.05 14.82 17.78 14.69C17.51 14.55 16.19 13.9 15.94 13.81C15.69 13.72 15.51 13.68 15.33 13.95C15.15 14.22 14.64 14.82 14.48 15C14.33 15.19 14.17 15.21 13.9 15.08C13.63 14.94 12.76 14.66 11.72 13.74C10.91 13.02 10.36 12.13 10.2 11.86C10.04 11.59 10.18 11.44 10.32 11.31C10.45 11.18 10.6 10.98 10.74 10.82C10.88 10.66 10.93 10.54 11.02 10.36C11.11 10.18 11.07 10.02 11 9.89C10.93 9.76 10.37 8.39 10.14 7.84C9.92 7.31 9.69 7.38 9.53 7.37L9.04 7.53Z"/>
+          </svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">WhatsApp Price & Offer Enquiry</span>
+          <span class="link-subtitle">Instant reply on furniture & appliances</span>
+        </div>
+        <div class="apple-chevron">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </a>
+    </div>
+
+    <!-- Trust & Value Highlights -->
+    <div class="trust-pills-wrap">
+      <div class="trust-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+        </svg>
+        <span>Quality Furnishings</span>
+      </div>
+      <div class="trust-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+          <line x1="7" y1="7" x2="7.01" y2="7"></line>
+        </svg>
+        <span>Affordable Prices</span>
+      </div>
+      <div class="trust-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+          <line x1="1" y1="10" x2="23" y2="10"></line>
+        </svg>
+        <span>Easy EMI Available</span>
+      </div>
+      <div class="trust-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="1" y="3" width="15" height="13"></rect>
+          <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+          <circle cx="5.5" cy="18.5" r="2.5"></circle>
+          <circle cx="18.5" cy="18.5" r="2.5"></circle>
+        </svg>
+        <span>Doorstep Delivery</span>
+      </div>
+    </div>
+
+    <!-- 1-Tap Product Categories (WhatsApp Pre-filled Enquiry) -->
+    <div class="section-title" id="categories">Tap to Enquire on WhatsApp</div>
+    <div class="category-grid">
+      <a href="https://wa.me/918220225555?text=Hi%20Zion%20Furniture%2C%20I%27m%20interested%20in%20Sofas%20%26%20Living%20Room%20furniture." data-wa-topic="Sofas & Living Room furniture" target="_blank" rel="noopener noreferrer" class="category-card wa-cat-link">
+        <div class="cat-top-row">
+          <div class="cat-icon cat-sofa">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"></path>
+              <path d="M2 11v5a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H6v-2a2 2 0 0 0-4 0z"></path>
+              <path d="M4 18v2"></path>
+              <path d="M20 18v2"></path>
+            </svg>
+          </div>
+          <span class="cat-wa-badge">Enquire</span>
+        </div>
+        <div class="cat-title">Sofas & Living</div>
+        <div class="cat-desc">Corner sofas, recliners & teapoys</div>
+      </a>
+
+      <a href="https://wa.me/918220225555?text=Hi%20Zion%20Furniture%2C%20I%27m%20interested%20in%20Beds%2C%20Cots%20%26%20Mattresses." data-wa-topic="Beds, Cots & Mattresses" target="_blank" rel="noopener noreferrer" class="category-card wa-cat-link">
+        <div class="cat-top-row">
+          <div class="cat-icon cat-bed">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 4v16"></path>
+              <path d="M2 8h18a2 2 0 0 1 2 2v10"></path>
+              <path d="M2 17h20"></path>
+              <path d="M6 8v9"></path>
+            </svg>
+          </div>
+          <span class="cat-wa-badge">Enquire</span>
+        </div>
+        <div class="cat-title">Beds & Mattresses</div>
+        <div class="cat-desc">Wooden cots, spring & foam beds</div>
+      </a>
+
+      <a href="https://wa.me/918220225555?text=Hi%20Zion%20Furniture%2C%20I%27m%20interested%20in%20Dining%20Sets%20%26%20Wardrobes." data-wa-topic="Dining Sets & Wardrobes" target="_blank" rel="noopener noreferrer" class="category-card wa-cat-link">
+        <div class="cat-top-row">
+          <div class="cat-icon cat-dining">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+              <line x1="12" y1="3" x2="12" y2="21"></line>
+              <line x1="9" y1="11" x2="9" y2="13"></line>
+              <line x1="15" y1="11" x2="15" y2="13"></line>
+            </svg>
+          </div>
+          <span class="cat-wa-badge">Enquire</span>
+        </div>
+        <div class="cat-title">Dining & Wardrobes</div>
+        <div class="cat-desc">Dining tables, bureaus & almirahs</div>
+      </a>
+
+      <a href="https://wa.me/918220225555?text=Hi%20Zion%20Electronics%2C%20I%27m%20interested%20in%20LED%20TVs%20%26%20Audio%20Systems." data-wa-topic="LED TVs & Audio Systems" target="_blank" rel="noopener noreferrer" class="category-card wa-cat-link">
+        <div class="cat-top-row">
+          <div class="cat-icon cat-tv">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+              <polyline points="17 2 12 7 7 2"></polyline>
+            </svg>
+          </div>
+          <span class="cat-wa-badge">Enquire</span>
+        </div>
+        <div class="cat-title">LED TVs & Audio</div>
+        <div class="cat-desc">Smart 4K TVs & home theaters</div>
+      </a>
+
+      <a href="https://wa.me/918220225555?text=Hi%20Zion%20Electronics%2C%20I%27m%20interested%20in%20Refrigerators%20%26%20Washing%20Machines." data-wa-topic="Refrigerators & Washing Machines" target="_blank" rel="noopener noreferrer" class="category-card wa-cat-link">
+        <div class="cat-top-row">
+          <div class="cat-icon cat-fridge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="2" width="14" height="20" rx="2"></rect>
+              <line x1="5" y1="10" x2="19" y2="10"></line>
+              <line x1="9" y1="6" x2="9" y2="8"></line>
+              <line x1="9" y1="13" x2="9" y2="16"></line>
+            </svg>
+          </div>
+          <span class="cat-wa-badge">Enquire</span>
+        </div>
+        <div class="cat-title">Fridges & Washers</div>
+        <div class="cat-desc">Double door & front-load washers</div>
+      </a>
+
+      <a href="https://wa.me/918220225555?text=Hi%20Zion%20Electronics%2C%20I%27m%20interested%20in%20ACs%20%26%20Home%20Appliances." data-wa-topic="ACs & Home Appliances" target="_blank" rel="noopener noreferrer" class="category-card wa-cat-link">
+        <div class="cat-top-row">
+          <div class="cat-icon cat-ac">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v20"></path>
+              <path d="M2 12h20"></path>
+              <path d="m4.93 4.93 14.14 14.14"></path>
+              <path d="m19.07 4.93-14.14 14.14"></path>
+            </svg>
+          </div>
+          <span class="cat-wa-badge">Enquire</span>
+        </div>
+        <div class="cat-title">ACs & Appliances</div>
+        <div class="cat-desc">Inverter ACs, mixers & grinders</div>
+      </a>
+    </div>
+
+    <!-- Social Media Section -->
+    <div class="section-title">Follow Us for Latest Offers</div>
+    <div class="links-group">
+      <a href="https://www.instagram.com/zionfurnitureandelectronics/?hl=en" target="_blank" rel="noopener noreferrer" class="apple-link-card">
+        <div class="apple-app-icon icon-instagram-app">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">Instagram</span>
+          <span class="link-subtitle">@zionfurnitureandelectronics • New Arrivals & Reels</span>
+        </div>
+        <div class="apple-chevron">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </a>
+
+      <a href="https://www.facebook.com/zionfurnitureandelectronics/" target="_blank" rel="noopener noreferrer" class="apple-link-card">
+        <div class="apple-app-icon icon-facebook-app">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+          </svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">Facebook Page</span>
+          <span class="link-subtitle">Zion Furniture & Electronics • Festival Deals</span>
+        </div>
+        <div class="apple-chevron">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </a>
+    </div>
+
+    <!-- Showroom Locations & Live Google Map Card -->
+    <div class="section-title">Showroom Locations & Map</div>
+    <div class="address-card">
+      <!-- Apple Segmented Branch Switcher -->
+      <div class="segmented-control" role="tablist" aria-label="Select Showroom Branch">
+        <button class="seg-btn active" id="tabTirunelveli" role="tab" aria-selected="true" type="button">Tirunelveli</button>
+        <button class="seg-btn" id="tabPalani" role="tab" aria-selected="false" type="button">Palani</button>
+      </div>
+
+      <div class="address-header">
+        <div class="address-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+        </div>
+        <div>
+          <div class="address-heading" id="branchHeading">Zion Furniture & Electronics — Tirunelveli</div>
+          <div class="address-phone-sub" id="branchPhoneLabel">Call / WhatsApp: 082202 25555</div>
+        </div>
+      </div>
+
+      <div class="address-body-en" id="branchAddressText">
+        No. 744A/1, Tiruchendur Main Road, Rahmath Nagar, Palayamkottai, Tirunelveli, Tamil Nadu 627011.
+      </div>
+
+      <div class="map-embed-container">
+        <iframe
+          id="branchMapFrame"
+          title="Zion Furniture and Electronics Location Map"
+          src="https://maps.google.com/maps?q=Zion+Furniture+and+Electronics,+8.71869,77.7588764&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <div class="address-actions">
+        <a href="https://maps.app.goo.gl/1RvLyggrqHN2zVs86" id="branchOpenMapBtn" target="_blank" rel="noopener noreferrer" class="apple-btn apple-btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+          </svg>
+          <span>Open in Maps</span>
+        </a>
+        <button id="copyAddressBtn" class="apple-btn apple-btn-secondary" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span>Copy Address</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Footer: Powered by G.P.R Offset Printers -->
+    <footer>
+      <a href="http://gprprinters.vercel.app" target="_blank" rel="noopener noreferrer" class="gpr-apple-card" title="Visit G.P.R Offset Printers">
+        <span class="gpr-powered-tag">POWERED BY</span>
+        <div class="gpr-brand-row">
+          <img src="gpr_logo_250px.png" alt="G.P.R Offset Printers Logo" class="gpr-logo">
+          <span class="gpr-brand-name">G.P.R Offset Printers, Tirunelveli</span>
+          <svg class="gpr-ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+        </div>
+      </a>
+      <span class="footer-tagline">For all your printing needs | Offset, Digital & Custom Prints | Serving World from Tirunelveli</span>
+    </footer>
+
+  </div>
+
+  <!-- Apple Toast -->
+  <div class="apple-toast" id="toastBox">
+    <svg viewBox="0 0 24 24">
+      <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+    </svg>
+    <span id="toastMsg">Notification</span>
+  </div>
+
+  <script>
+    // =========================================
+    // Theme Management (Light Default)
+    // =========================================
+    const htmlElem = document.documentElement;
+    const themeToggleBtn = document.getElementById('themeToggleBtn');
+    const themeToggleLabel = document.getElementById('themeToggleLabel');
+
+    function applyTheme(theme) {
+      htmlElem.setAttribute('data-theme', theme);
+      if (theme === 'dark') {
+        themeToggleLabel.textContent = 'Light';
+        document.querySelector('meta[name="theme-color"]').setAttribute('content', '#000000');
+      } else {
+        themeToggleLabel.textContent = 'Dark';
+        document.querySelector('meta[name="theme-color"]').setAttribute('content', '#f2f2f7');
+      }
+      localStorage.setItem('qr_bio_theme', theme);
+    }
+
+    applyTheme(localStorage.getItem('qr_bio_theme') || 'light');
+
+    themeToggleBtn.addEventListener('click', () => {
+      const next = (htmlElem.getAttribute('data-theme') || 'light') === 'light' ? 'dark' : 'light';
+      applyTheme(next);
+      showToast(next === 'dark' ? 'Dark theme enabled' : 'Light theme enabled');
+    });
+
+    // =========================================
+    // Toast Helper
+    // =========================================
+    function showToast(message) {
+      const toast = document.getElementById('toastBox');
+      document.getElementById('toastMsg').textContent = message;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2600);
+    }
+
+    // =========================================
+    // Live Store Hours Indicator (9:30 AM - 9:00 PM IST)
+    // =========================================
+    (function updateStoreStatus() {
+      const now = new Date();
+      const mins = now.getHours() * 60 + now.getMinutes();
+      const isOpen = mins >= (9 * 60 + 30) && mins < (21 * 60);
+      const pill = document.getElementById('storeStatusPill');
+      const dot = document.getElementById('storeStatusDot');
+      const text = document.getElementById('storeStatusText');
+
+      if (isOpen) {
+        pill.className = 'status-pill status-pill-open';
+        dot.className = 'tag-dot';
+        text.textContent = 'Open Now • 9:30 AM – 9:00 PM';
+      } else {
+        pill.className = 'status-pill status-pill-closed';
+        dot.className = 'tag-dot closed';
+        text.textContent = 'Closed • Opens 9:30 AM';
+      }
+    })();
+
+    // =========================================
+    // Branch Switcher (Tirunelveli & Palani)
+    // =========================================
+    const branches = {
+      tirunelveli: {
+        heading: 'Zion Furniture & Electronics — Tirunelveli',
+        phoneDisplay: '082202 25555',
+        phoneTel: 'tel:+918220225555',
+        waNum: '918220225555',
+        address: 'No. 744A/1, Tiruchendur Main Road, Rahmath Nagar, Palayamkottai, Tirunelveli, Tamil Nadu 627011.',
+        mapUrl: 'https://maps.app.goo.gl/1RvLyggrqHN2zVs86',
+        embedSrc: 'https://maps.google.com/maps?q=Zion+Furniture+and+Electronics,+8.71869,77.7588764&t=&z=16&ie=UTF8&iwloc=&output=embed'
+      },
+      palani: {
+        heading: 'Zion Furniture & Electronics — Palani',
+        phoneDisplay: '097872 99508',
+        phoneTel: 'tel:+919787299508',
+        waNum: '919787299508',
+        address: 'CGXG+7WC, Laxmipuram, Palani, Sivagiripatti, Tamil Nadu 624601.',
+        mapUrl: 'https://maps.app.goo.gl/or78Gw8vB9FugrseA',
+        embedSrc: 'https://maps.google.com/maps?q=Zion+Furniture,+10.4481973,77.5272771&t=&z=16&ie=UTF8&iwloc=&output=embed'
+      }
+    };
+
+    let currentBranch = 'tirunelveli';
+    const tabTirunelveli = document.getElementById('tabTirunelveli');
+    const tabPalani = document.getElementById('tabPalani');
+
+    function selectBranch(key) {
+      currentBranch = key;
+      const b = branches[key];
+
+      tabTirunelveli.classList.toggle('active', key === 'tirunelveli');
+      tabTirunelveli.setAttribute('aria-selected', key === 'tirunelveli');
+      tabPalani.classList.toggle('active', key === 'palani');
+      tabPalani.setAttribute('aria-selected', key === 'palani');
+
+      document.getElementById('branchHeading').textContent = b.heading;
+      document.getElementById('branchPhoneLabel').textContent = 'Call / WhatsApp: ' + b.phoneDisplay;
+      document.getElementById('branchAddressText').textContent = b.address;
+      document.getElementById('branchMapFrame').src = b.embedSrc;
+      document.getElementById('branchOpenMapBtn').href = b.mapUrl;
+
+      // Sync quick actions and category WhatsApp links to active branch
+      document.getElementById('quickCallBtn').href = b.phoneTel;
+      document.getElementById('quickWaBtn').href = `https://wa.me/${b.waNum}?text=${encodeURIComponent('Hi Zion Furniture & Electronics (' + (key === 'tirunelveli' ? 'Tirunelveli' : 'Palani') + '), I would like to enquire about products.')}`;
+      document.getElementById('quickMapBtn').href = b.mapUrl;
+
+      document.querySelectorAll('.wa-cat-link').forEach(el => {
+        const topic = el.getAttribute('data-wa-topic');
+        el.href = `https://wa.me/${b.waNum}?text=${encodeURIComponent("Hi Zion Furniture & Electronics, I'm interested in " + topic + ".")}`;
+      });
+    }
+
+    tabTirunelveli.addEventListener('click', () => selectBranch('tirunelveli'));
+    tabPalani.addEventListener('click', () => selectBranch('palani'));
+
+    // =========================================
+    // Copy Address Handler
+    // =========================================
+    document.getElementById('copyAddressBtn').addEventListener('click', async () => {
+      const addr = branches[currentBranch].address;
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(addr);
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = addr;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+        }
+        showToast('Showroom address copied!');
+      } catch {
+        showToast(addr);
+      }
+    });
+
+    // =========================================
+    // Share Profile Handler
+    // =========================================
+    document.getElementById('shareBtn').addEventListener('click', async () => {
+      const shareData = {
+        title: 'Zion Furniture & Electronics | Tirunelveli & Palani',
+        text: 'Check out Zion Furniture & Electronics — Affordable furniture & home appliances in Tirunelveli & Palani:',
+        url: window.location.href
+      };
+
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+        } catch (err) {
+          if (err.name !== 'AbortError') copyUrlFallback();
+        }
+      } else {
+        copyUrlFallback();
+      }
+    });
+
+    function copyUrlFallback() {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(window.location.href).then(() => showToast('Link copied to clipboard!'));
+      } else {
+        showToast('Link: ' + window.location.href);
+      }
+    }
+  </script>
+</body>
+</html>
