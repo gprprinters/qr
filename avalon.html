@@ -1,0 +1,1662 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Avalon Data Products | Tirunelveli, Palayamkottai & Chennai</title>
+
+  <!-- Meta SEO & Apple Mobile Web App -->
+  <meta name="description" content="Avalon Data Products — Trusted Name Since 1995. Laptops, Desktops, Printers, CCTV, Networking & Chip-Level IT Service across Tirunelveli, Palayamkottai & Chennai.">
+  <meta name="theme-color" content="#f2f2f7">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta property="og:title" content="Avalon Data Products | Trusted Name Since 1995">
+  <meta property="og:description" content="Complete IT Solutions — Laptops, Desktops, Printers, CCTV & Chip-Level Service in Tirunelveli & Chennai.">
+  <meta property="og:image" content="avalon_logo.png">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon & Apple Touch Icon -->
+  <link rel="icon" type="image/png" href="avalon_logo.png">
+  <link rel="apple-touch-icon" href="avalon_logo.png">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       APPLE HIG DESIGN SYSTEM — AVALON DATA PRODUCTS (TECH EDITION)
+       ========================================================================== */
+    :root, [data-theme="light"] {
+      --ios-bg: #f2f2f7;
+      --ios-bg-overlay: linear-gradient(180deg, rgba(255, 255, 255, 0.45) 0%, rgba(242, 242, 247, 0.70) 100%);
+      --bg-watermark-opacity: 0.18;
+
+      /* Apple Frosted Glass */
+      --card-bg: rgba(255, 255, 255, 0.78);
+      --card-border: rgba(255, 255, 255, 0.88);
+      --card-inner-shine: inset 0 1px 1px 0 rgba(255, 255, 255, 0.95);
+      --card-hover-bg: rgba(255, 255, 255, 0.94);
+      --card-hover-border: rgba(0, 122, 255, 0.38);
+
+      /* Brand & Typography */
+      --text-primary: #1c1c1e;
+      --text-secondary: #5c5c60;
+      --text-tertiary: #8e8e93;
+      --brand-blue: #0056d2;
+      --ios-accent: #007aff;
+      --brand-gold: #d97706;
+
+      /* Pills & Segmented Control */
+      --pill-bg: rgba(255, 255, 255, 0.84);
+      --pill-border: rgba(255, 255, 255, 0.92);
+      --pill-text: #1c1c1e;
+      --seg-bg: rgba(118, 118, 128, 0.14);
+      --seg-active-bg: #ffffff;
+      --seg-active-shadow: 0 3px 8px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.06);
+
+      /* Shadows */
+      --shadow-apple-card: 0 4px 20px -2px rgba(0, 0, 0, 0.06), 0 2px 6px -1px rgba(0, 0, 0, 0.04);
+      --shadow-apple-card-hover: 0 12px 30px -4px rgba(0, 0, 0, 0.1), 0 4px 10px -2px rgba(0, 0, 0, 0.06);
+      --shadow-pill: 0 2px 8px rgba(0, 0, 0, 0.06);
+
+      /* Footer (GPR) */
+      --footer-bg: rgba(255, 255, 255, 0.88);
+      --footer-border: rgba(217, 119, 6, 0.35);
+      --gpr-glow: #d97706;
+      --gpr-shadow: 0 4px 20px rgba(217, 119, 6, 0.22);
+      --map-border: rgba(255, 255, 255, 0.85);
+    }
+
+    [data-theme="dark"] {
+      --ios-bg: #000000;
+      --ios-bg-overlay: linear-gradient(180deg, rgba(12, 16, 28, 0.65) 0%, rgba(8, 10, 16, 0.85) 100%);
+      --bg-watermark-opacity: 0.17;
+
+      --card-bg: rgba(28, 28, 30, 0.74);
+      --card-border: rgba(255, 255, 255, 0.14);
+      --card-inner-shine: inset 0 1px 1px 0 rgba(255, 255, 255, 0.18);
+      --card-hover-bg: rgba(44, 44, 46, 0.88);
+      --card-hover-border: rgba(10, 132, 255, 0.48);
+
+      --text-primary: #f2f2f7;
+      --text-secondary: #aeaeb2;
+      --text-tertiary: #8e8e93;
+      --brand-blue: #38bdf8;
+      --ios-accent: #0a84ff;
+      --brand-gold: #fbbf24;
+
+      --pill-bg: rgba(44, 44, 46, 0.8);
+      --pill-border: rgba(255, 255, 255, 0.15);
+      --pill-text: #f2f2f7;
+      --seg-bg: rgba(118, 118, 128, 0.28);
+      --seg-active-bg: rgba(99, 99, 102, 0.72);
+      --seg-active-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+
+      --shadow-apple-card: 0 8px 32px 0 rgba(0, 0, 0, 0.45);
+      --shadow-apple-card-hover: 0 16px 42px 0 rgba(0, 0, 0, 0.6);
+      --shadow-pill: 0 4px 12px rgba(0, 0, 0, 0.35);
+
+      --footer-bg: rgba(28, 28, 30, 0.84);
+      --footer-border: rgba(245, 158, 11, 0.35);
+      --gpr-glow: #fbbf24;
+      --gpr-shadow: 0 4px 25px rgba(245, 158, 11, 0.35);
+      --map-border: rgba(255, 255, 255, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", "Plus Jakarta Sans", sans-serif;
+      background-color: var(--ios-bg);
+      background-image: var(--ios-bg-overlay);
+      background-attachment: fixed;
+      color: var(--text-primary);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: max(20px, env(safe-area-inset-top)) 16px max(36px, env(safe-area-inset-bottom));
+      line-height: 1.45;
+      position: relative;
+      transition: background-color 0.35s cubic-bezier(0.16, 1, 0.3, 1), color 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Fixed Showroom Watermark Background */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: url('avalon_bg.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      opacity: var(--bg-watermark-opacity);
+      pointer-events: none;
+      z-index: -1;
+      filter: contrast(1.05);
+      transition: opacity 0.35s ease;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 460px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ==========================================================================
+       TOP UTILITY BAR
+       ========================================================================== */
+    .top-utility-bar {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .apple-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--pill-text);
+      background: var(--pill-bg);
+      border: 1px solid var(--pill-border);
+      border-radius: 9999px;
+      cursor: pointer;
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      box-shadow: var(--shadow-pill);
+      transition: transform 0.15s cubic-bezier(0.25, 1, 0.5, 1), background 0.2s ease;
+      text-decoration: none;
+      user-select: none;
+    }
+
+    .apple-pill-btn:hover { transform: scale(1.03); }
+    .apple-pill-btn:active { transform: scale(0.96); }
+    .apple-pill-btn svg { width: 15px; height: 15px; flex-shrink: 0; }
+
+    .theme-icon-sun { display: none; }
+    .theme-icon-moon { display: block; }
+    [data-theme="dark"] .theme-icon-sun { display: block; }
+    [data-theme="dark"] .theme-icon-moon { display: none; }
+
+    /* ==========================================================================
+       PROFILE HEADER
+       ========================================================================== */
+    .profile-header {
+      text-align: center;
+      margin-bottom: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .logo-card-wrap {
+      position: relative;
+      background: #ffffff;
+      padding: 12px 18px;
+      border-radius: 24px;
+      box-shadow: 0 10px 28px -4px rgba(0, 0, 0, 0.16), 0 0 0 1px rgba(255, 255, 255, 0.85);
+      margin-bottom: 14px;
+      max-width: 240px;
+      width: 100%;
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .logo-card-wrap:hover { transform: scale(1.02); }
+
+    .logo-banner-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: contain;
+    }
+
+    .verified-seal {
+      position: absolute;
+      bottom: -8px;
+      right: -8px;
+      background: #ffffff;
+      border-radius: 50%;
+      width: 28px;
+      height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.22);
+    }
+
+    [data-theme="dark"] .verified-seal { background: #1c1c1e; }
+    .verified-seal svg { width: 22px; height: 22px; fill: #007aff; }
+
+    .brand-title-en {
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+      line-height: 1.25;
+    }
+
+    .brand-tagline {
+      font-size: 13px;
+      color: var(--text-secondary);
+      font-weight: 500;
+      max-width: 390px;
+      margin-bottom: 10px;
+      line-height: 1.45;
+    }
+
+    .status-pills-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .status-pill-open {
+      background: rgba(52, 199, 89, 0.14);
+      border: 1px solid rgba(52, 199, 89, 0.35);
+      color: #15803d;
+    }
+
+    [data-theme="dark"] .status-pill-open {
+      color: #4ade80;
+      background: rgba(52, 199, 89, 0.18);
+    }
+
+    .status-pill-closed {
+      background: rgba(239, 68, 68, 0.14);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      color: #b91c1c;
+    }
+
+    [data-theme="dark"] .status-pill-closed { color: #f87171; }
+
+    .status-pill-tech {
+      background: rgba(0, 122, 255, 0.10);
+      border: 1px solid rgba(0, 122, 255, 0.25);
+      color: var(--brand-blue);
+    }
+
+    .tag-dot {
+      width: 7px;
+      height: 7px;
+      background-color: #22c55e;
+      border-radius: 50%;
+      box-shadow: 0 0 8px #22c55e;
+      animation: pulse 2.2s infinite ease-in-out;
+    }
+
+    .tag-dot.closed {
+      background-color: #ef4444;
+      box-shadow: 0 0 8px #ef4444;
+      animation: none;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(0.95); opacity: 0.8; }
+      50% { transform: scale(1.25); opacity: 1; }
+    }
+
+    /* ==========================================================================
+       QUICK ACTIONS (4-Button Apple Control Center Squircles)
+       ========================================================================== */
+    .quick-actions-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      width: 100%;
+      margin-bottom: 22px;
+    }
+
+    .quick-widget {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 7px;
+      padding: 13px 4px 11px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      box-shadow: var(--shadow-apple-card), var(--card-inner-shine);
+      transition: transform 0.15s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.2s ease;
+      user-select: none;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .quick-widget:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-apple-card-hover), var(--card-inner-shine);
+    }
+
+    .quick-widget:active { transform: scale(0.94); }
+
+    .widget-icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      transition: transform 0.2s ease;
+    }
+
+    .quick-widget:hover .widget-icon-box { transform: scale(1.06); }
+    .widget-icon-box svg { width: 21px; height: 21px; stroke-width: 2.2; }
+
+    .widget-icon-call { background: linear-gradient(180deg, #34d399 0%, #10b981 100%); }
+    .widget-icon-wa { background: linear-gradient(180deg, #2dd4bf 0%, #059669 100%); }
+    .widget-icon-web { background: linear-gradient(180deg, #38bdf8 0%, #0284c7 100%); }
+    .widget-icon-nav { background: linear-gradient(180deg, #3b82f6 0%, #1d4ed8 100%); }
+
+    /* ==========================================================================
+       SECTION HEADERS
+       ========================================================================== */
+    .section-title {
+      width: 100%;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-tertiary);
+      margin: 10px 0 10px 6px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--card-border);
+      opacity: 0.7;
+    }
+
+    /* ==========================================================================
+       APPLE FROSTED LINK CARDS
+       ========================================================================== */
+    .links-group {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .apple-link-card {
+      display: flex;
+      align-items: center;
+      padding: 13px 16px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 22px;
+      text-decoration: none;
+      color: var(--text-primary);
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      box-shadow: var(--shadow-apple-card), var(--card-inner-shine);
+      transition: transform 0.16s cubic-bezier(0.25, 1, 0.5, 1), background 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      user-select: none;
+    }
+
+    .apple-link-card:hover {
+      transform: translateY(-2px) scale(1.008);
+      background: var(--card-hover-bg);
+      border-color: var(--card-hover-border);
+      box-shadow: var(--shadow-apple-card-hover), var(--card-inner-shine);
+    }
+
+    .apple-link-card:active { transform: scale(0.975); }
+
+    .apple-app-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-right: 14px;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15), inset 0 1px 1px rgba(255, 255, 255, 0.35);
+      transition: transform 0.2s ease;
+    }
+
+    .apple-link-card:hover .apple-app-icon { transform: scale(1.06); }
+    .apple-app-icon svg { width: 23px; height: 23px; }
+
+    .icon-safari-web { background: linear-gradient(180deg, #38bdf8 0%, #0284c7 100%); }
+    .icon-instagram-app { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+    .icon-facebook-app { background: linear-gradient(180deg, #3b82f6 0%, #1d4ed8 100%); }
+    .icon-call-app { background: linear-gradient(180deg, #007aff 0%, #0051c7 100%); }
+    .icon-whatsapp-app { background: linear-gradient(180deg, #34d399 0%, #059669 100%); }
+
+    .link-info {
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .link-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .link-subtitle {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      margin-top: 1px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .apple-chevron {
+      color: var(--text-tertiary);
+      flex-shrink: 0;
+      margin-left: 10px;
+      display: flex;
+      align-items: center;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .apple-link-card:hover .apple-chevron {
+      transform: translateX(3px);
+      color: var(--ios-accent);
+    }
+
+    .apple-chevron svg { width: 18px; height: 18px; }
+
+    /* ==========================================================================
+       TRUST HIGHLIGHTS PILLS
+       ========================================================================== */
+    .trust-pills-wrap {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .trust-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-primary);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: var(--shadow-pill), var(--card-inner-shine);
+    }
+
+    .trust-pill svg {
+      width: 14px;
+      height: 14px;
+      color: var(--ios-accent);
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       3-BRANCH LOCATION CARD + SEGMENTED CONTROL
+       ========================================================================== */
+    .address-card {
+      width: 100%;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 18px;
+      margin-bottom: 24px;
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      box-shadow: var(--shadow-apple-card), var(--card-inner-shine);
+    }
+
+    .segmented-control {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background: var(--seg-bg);
+      padding: 3px;
+      border-radius: 14px;
+      margin-bottom: 16px;
+      gap: 2px;
+    }
+
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 8px 4px;
+      border-radius: 11px;
+      cursor: pointer;
+      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .seg-btn.active {
+      background: var(--seg-active-bg);
+      color: var(--text-primary);
+      font-weight: 700;
+      box-shadow: var(--seg-active-shadow);
+    }
+
+    .address-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .address-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(180deg, #38bdf8 0%, #0056d2 100%);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 10px rgba(0, 86, 210, 0.28);
+    }
+
+    .address-heading {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .address-phone-sub {
+      font-size: 12.5px;
+      color: var(--ios-accent);
+      font-weight: 600;
+    }
+
+    .address-body-en {
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+
+    .map-embed-container {
+      width: 100%;
+      height: 195px;
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 14px;
+      border: 1px solid var(--map-border);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+      background: #e5e5ea;
+    }
+
+    .map-embed-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .address-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .apple-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 11px 14px;
+      border-radius: 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.15s cubic-bezier(0.25, 1, 0.5, 1), filter 0.2s ease;
+      user-select: none;
+    }
+
+    .apple-btn:active { transform: scale(0.96); }
+
+    .apple-btn-primary {
+      background: linear-gradient(180deg, #007aff 0%, #0056d2 100%);
+      color: #ffffff;
+      border: none;
+      box-shadow: 0 4px 12px rgba(0, 122, 255, 0.3);
+    }
+
+    .apple-btn-primary:hover { filter: brightness(1.06); }
+
+    .apple-btn-secondary {
+      background: var(--pill-bg);
+      color: var(--text-primary);
+      border: 1px solid var(--card-border);
+    }
+
+    .apple-btn-secondary:hover { background: var(--card-hover-bg); }
+    .apple-btn svg { width: 16px; height: 16px; }
+
+    /* ==========================================================================
+       IT PRODUCTS & SERVICES GRID (Bottom, Above Brand Footer)
+       ========================================================================== */
+    .category-grid {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 11px;
+      margin-bottom: 26px;
+    }
+
+    .category-card {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 14px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      text-decoration: none;
+      color: var(--text-primary);
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      box-shadow: var(--shadow-apple-card), var(--card-inner-shine);
+      transition: transform 0.16s cubic-bezier(0.25, 1, 0.5, 1), background 0.2s ease, border-color 0.2s ease;
+      user-select: none;
+    }
+
+    .category-card:hover {
+      transform: translateY(-2px);
+      background: var(--card-hover-bg);
+      border-color: var(--card-hover-border);
+      box-shadow: var(--shadow-apple-card-hover), var(--card-inner-shine);
+    }
+
+    .category-card:active { transform: scale(0.96); }
+
+    .cat-top-row {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .cat-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    }
+
+    .cat-icon svg { width: 19px; height: 19px; }
+
+    .cat-wa-badge {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #059669;
+      background: rgba(16, 185, 129, 0.14);
+      padding: 2px 8px;
+      border-radius: 9999px;
+    }
+
+    [data-theme="dark"] .cat-wa-badge { color: #34d399; }
+
+    .cat-title {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      line-height: 1.25;
+    }
+
+    .cat-desc {
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      line-height: 1.3;
+    }
+
+    .cat-laptop { background: linear-gradient(180deg, #3b82f6 0%, #1d4ed8 100%); }
+    .cat-desktop { background: linear-gradient(180deg, #6366f1 0%, #4338ca 100%); }
+    .cat-printer { background: linear-gradient(180deg, #0ea5e9 0%, #0369a1 100%); }
+    .cat-cctv { background: linear-gradient(180deg, #ef4444 0%, #b91c1c 100%); }
+    .cat-service { background: linear-gradient(180deg, #f59e0b 0%, #b45309 100%); }
+    .cat-storage { background: linear-gradient(180deg, #10b981 0%, #047857 100%); }
+
+    /* ==========================================================================
+       FOOTER: POWERED BY G.P.R OFFSET PRINTERS
+       ========================================================================== */
+    footer {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-top: 8px;
+      text-align: center;
+    }
+
+    .gpr-apple-card {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      padding: 13px 24px;
+      border-radius: 24px;
+      background: var(--footer-bg);
+      border: 1px solid var(--footer-border);
+      text-decoration: none;
+      box-shadow: var(--gpr-shadow), var(--card-inner-shine);
+      transition: transform 0.16s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      user-select: none;
+    }
+
+    .gpr-apple-card:hover {
+      transform: translateY(-2px) scale(1.02);
+      border-color: var(--gpr-glow);
+      box-shadow: 0 8px 30px rgba(217, 119, 6, 0.38), var(--card-inner-shine);
+    }
+
+    .gpr-apple-card:active { transform: scale(0.97); }
+
+    .gpr-powered-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .gpr-brand-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .gpr-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      object-fit: contain;
+      flex-shrink: 0;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.18));
+    }
+
+    .gpr-brand-name {
+      color: var(--gpr-glow);
+      font-size: 14.5px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      text-shadow: 0 0 10px rgba(217, 119, 6, 0.35);
+    }
+
+    .gpr-ext-icon {
+      width: 14px;
+      height: 14px;
+      color: var(--gpr-glow);
+      opacity: 0.85;
+      flex-shrink: 0;
+    }
+
+    .footer-tagline {
+      font-size: 11.5px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+      margin-top: 10px;
+      max-width: 440px;
+      padding: 0 12px;
+      font-weight: 500;
+      opacity: 0.95;
+    }
+
+    /* ==========================================================================
+       APPLE ACTION SHEET MODAL (3-Branch Directions Picker)
+       ========================================================================== */
+    .apple-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 16px 12px max(20px, env(safe-area-inset-bottom));
+      z-index: 10000;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .apple-modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .apple-action-sheet {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transform: translateY(30px);
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .apple-modal-backdrop.open .apple-action-sheet {
+      transform: translateY(0);
+    }
+
+    .sheet-group {
+      background: var(--card-hover-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      overflow: hidden;
+      backdrop-filter: blur(30px) saturate(190%);
+      -webkit-backdrop-filter: blur(30px) saturate(190%);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .sheet-header {
+      padding: 14px 16px 12px;
+      text-align: center;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .sheet-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .sheet-subtitle {
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .sheet-option {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      text-decoration: none;
+      color: var(--text-primary);
+      border-bottom: 1px solid var(--card-border);
+      transition: background 0.15s ease;
+    }
+
+    .sheet-option:last-child { border-bottom: none; }
+
+    .sheet-option:hover, .sheet-option:active {
+      background: rgba(0, 122, 255, 0.08);
+    }
+
+    .sheet-opt-left {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+    }
+
+    .sheet-opt-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ios-accent);
+    }
+
+    .sheet-opt-desc {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .sheet-opt-icon {
+      width: 18px;
+      height: 18px;
+      color: var(--ios-accent);
+      flex-shrink: 0;
+    }
+
+    .sheet-cancel-btn {
+      width: 100%;
+      padding: 14px;
+      background: var(--card-hover-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+      cursor: pointer;
+      backdrop-filter: blur(30px) saturate(190%);
+      -webkit-backdrop-filter: blur(30px) saturate(190%);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+      transition: transform 0.15s ease;
+    }
+
+    .sheet-cancel-btn:active { transform: scale(0.97); }
+
+    /* Apple Toast */
+    .apple-toast {
+      position: fixed;
+      bottom: max(24px, env(safe-area-inset-bottom));
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: rgba(28, 28, 30, 0.94);
+      color: #ffffff;
+      padding: 10px 20px;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+      font-size: 13.5px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      opacity: 0;
+      pointer-events: none;
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      z-index: 9999;
+    }
+
+    .apple-toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    .apple-toast svg { width: 16px; height: 16px; fill: #34c759; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Top Utility Bar -->
+    <div class="top-utility-bar">
+      <button class="apple-pill-btn" id="themeToggleBtn" aria-label="Toggle Day and Night mode">
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <span id="themeToggleLabel">Dark</span>
+      </button>
+
+      <button class="apple-pill-btn" id="shareBtn" aria-label="Share this page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="18" cy="5" r="3"></circle>
+          <circle cx="6" cy="12" r="3"></circle>
+          <circle cx="18" cy="19" r="3"></circle>
+          <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+          <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+        </svg>
+        <span>Share</span>
+      </button>
+    </div>
+
+    <!-- Profile Header -->
+    <header class="profile-header">
+      <div class="logo-card-wrap">
+        <img class="logo-banner-img" src="avalon_logo.png" alt="Avalon Data Products Official Logo">
+        <div class="verified-seal" title="Verified Technology Partner">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+          </svg>
+        </div>
+      </div>
+
+      <h1 class="brand-title-en">Avalon Data Products</h1>
+      <p class="brand-tagline">Complete IT Solutions • Laptops, Desktops, Printers, CCTV & Chip-Level Service</p>
+
+      <div class="status-pills-row">
+        <div class="status-pill status-pill-open" id="storeStatusPill">
+          <span class="tag-dot" id="storeStatusDot"></span>
+          <span id="storeStatusText">Open • 10:00 AM – 8:30 PM</span>
+        </div>
+        <div class="status-pill status-pill-tech">
+          <span>Tirunelveli • Chennai</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- 4-Button Shortcut Bar -->
+    <div class="quick-actions-grid">
+      <a href="tel:+919842736494" class="quick-widget" aria-label="Call Avalon Data Products">
+        <div class="widget-icon-box widget-icon-call">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </div>
+        <span>Call</span>
+      </a>
+
+      <a href="https://wa.me/919842736494?text=Hello%20Avalon%20Data%20Products%2C%20I%20would%20like%20to%20enquire%20about%20products%20%26%20services." target="_blank" rel="noopener noreferrer" class="quick-widget" aria-label="WhatsApp Enquiry">
+        <div class="widget-icon-box widget-icon-wa">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M9.04 7.53C8.86 7.53 8.56 7.6 8.31 7.87C8.06 8.14 7.35 8.8 7.35 10.15C7.35 11.5 8.33 12.8 8.47 12.98C8.61 13.16 10.37 15.88 13.1 16.94C15.37 17.82 15.83 17.65 16.32 17.6C16.81 17.55 17.91 16.94 18.14 16.3C18.37 15.66 18.37 15.11 18.3 15C18.23 14.89 18.05 14.82 17.78 14.69C17.51 14.55 16.19 13.9 15.94 13.81C15.69 13.72 15.51 13.68 15.33 13.95C15.15 14.22 14.64 14.82 14.48 15C14.33 15.19 14.17 15.21 13.9 15.08C13.63 14.94 12.76 14.66 11.72 13.74C10.91 13.02 10.36 12.13 10.2 11.86C10.04 11.59 10.18 11.44 10.32 11.31C10.45 11.18 10.6 10.98 10.74 10.82C10.88 10.66 10.93 10.54 11.02 10.36C11.11 10.18 11.07 10.02 11 9.89C10.93 9.76 10.37 8.39 10.14 7.84C9.92 7.31 9.69 7.38 9.53 7.37L9.04 7.53Z"/>
+          </svg>
+        </div>
+        <span>WhatsApp</span>
+      </a>
+
+      <a href="https://www.avalondataproducts.com/" target="_blank" rel="noopener noreferrer" class="quick-widget" aria-label="Official Website">
+        <div class="widget-icon-box widget-icon-web">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+        </div>
+        <span>Website</span>
+      </a>
+
+      <button type="button" id="quickMapBtn" class="quick-widget" aria-label="Branch Directions">
+        <div class="widget-icon-box widget-icon-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+          </svg>
+        </div>
+        <span>Directions</span>
+      </button>
+    </div>
+
+    <!-- Official Web & Social Media Channels (Right below shortcut buttons) -->
+    <div class="section-title">Online Store & Social Media</div>
+    <div class="links-group">
+      <a href="https://www.avalondataproducts.com/" target="_blank" rel="noopener noreferrer" class="apple-link-card">
+        <div class="apple-app-icon icon-safari-web">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">Official E-Commerce Website</span>
+          <span class="link-subtitle">avalondataproducts.com • Shop Tech & Hardware</span>
+        </div>
+        <div class="apple-chevron">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/avalon_tirunelveli/" target="_blank" rel="noopener noreferrer" class="apple-link-card">
+        <div class="apple-app-icon icon-instagram-app">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">Instagram</span>
+          <span class="link-subtitle">@avalon_tirunelveli • Tech Deals & Unboxings</span>
+        </div>
+        <div class="apple-chevron">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </a>
+
+      <a href="https://www.facebook.com/avalondp/" target="_blank" rel="noopener noreferrer" class="apple-link-card">
+        <div class="apple-app-icon icon-facebook-app">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+          </svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">Facebook Page</span>
+          <span class="link-subtitle">Avalon Data Products • Offers & Tech Updates</span>
+        </div>
+        <div class="apple-chevron">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </a>
+    </div>
+
+    <!-- Direct Contact & Support -->
+    <div class="section-title">Direct Sales & Tech Support</div>
+    <div class="links-group">
+      <a href="tel:+919842736494" class="apple-link-card">
+        <div class="apple-app-icon icon-call-app">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">Call Hotline • +91 98427 36494</span>
+          <span class="link-subtitle">Sales, Service & Corporate Enquiries</span>
+        </div>
+        <div class="apple-chevron">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </a>
+
+      <a href="https://wa.me/919842736494?text=Hello%20Avalon%20Data%20Products%2C%20I%20need%20a%20quote%20/%20tech%20support." target="_blank" rel="noopener noreferrer" class="apple-link-card">
+        <div class="apple-app-icon icon-whatsapp-app">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M9.04 7.53C8.86 7.53 8.56 7.6 8.31 7.87C8.06 8.14 7.35 8.8 7.35 10.15C7.35 11.5 8.33 12.8 8.47 12.98C8.61 13.16 10.37 15.88 13.1 16.94C15.37 17.82 15.83 17.65 16.32 17.6C16.81 17.55 17.91 16.94 18.14 16.3C18.37 15.66 18.37 15.11 18.3 15C18.23 14.89 18.05 14.82 17.78 14.69C17.51 14.55 16.19 13.9 15.94 13.81C15.69 13.72 15.51 13.68 15.33 13.95C15.15 14.22 14.64 14.82 14.48 15C14.33 15.19 14.17 15.21 13.9 15.08C13.63 14.94 12.76 14.66 11.72 13.74C10.91 13.02 10.36 12.13 10.2 11.86C10.04 11.59 10.18 11.44 10.32 11.31C10.45 11.18 10.6 10.98 10.74 10.82C10.88 10.66 10.93 10.54 11.02 10.36C11.11 10.18 11.07 10.02 11 9.89C10.93 9.76 10.37 8.39 10.14 7.84C9.92 7.31 9.69 7.38 9.53 7.37L9.04 7.53Z"/>
+          </svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">WhatsApp Instant Quote</span>
+          <span class="link-subtitle">Check stock, pricing & service status</span>
+        </div>
+        <div class="apple-chevron">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </a>
+    </div>
+
+    <!-- Trust Highlights -->
+    <div class="trust-pills-wrap">
+      <div class="trust-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+        </svg>
+        <span>Trusted Since 1995</span>
+      </div>
+      <div class="trust-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+          <polyline points="22 4 12 14.01 9 11.01"></polyline>
+        </svg>
+        <span>Authorized Multi-Brand</span>
+      </div>
+      <div class="trust-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+        </svg>
+        <span>Chip-Level Service</span>
+      </div>
+    </div>
+
+    <!-- 3-Branch Locations & Live Google Map Card -->
+    <div class="section-title">Branches & Location Map</div>
+    <div class="address-card">
+      <div class="segmented-control" role="tablist" aria-label="Select Avalon Branch">
+        <button class="seg-btn active" id="tabTirunelveli" role="tab" aria-selected="true" type="button">Tirunelveli</button>
+        <button class="seg-btn" id="tabPalayamkottai" role="tab" aria-selected="false" type="button">Palayamkottai</button>
+        <button class="seg-btn" id="tabChennai" role="tab" aria-selected="false" type="button">Chennai</button>
+      </div>
+
+      <div class="address-header">
+        <div class="address-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+        </div>
+        <div>
+          <div class="address-heading" id="branchHeading">Avalon Data Products — Tirunelveli</div>
+          <div class="address-phone-sub">Call / WhatsApp: +91 98427 36494</div>
+        </div>
+      </div>
+
+      <div class="address-body-en" id="branchAddressText">
+        Avalon Data Products, Tirunelveli Main Showroom, Tamil Nadu.
+      </div>
+
+      <div class="map-embed-container">
+        <iframe
+          id="branchMapFrame"
+          title="Avalon Data Products Location Map"
+          src="https://maps.google.com/maps?q=8.7265152,77.729105&hl=en&z=16&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <div class="address-actions">
+        <a href="https://maps.app.goo.gl/zDKiX9ry1qdiBr1c9" id="branchOpenMapBtn" target="_blank" rel="noopener noreferrer" class="apple-btn apple-btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+          </svg>
+          <span>Open in Maps</span>
+        </a>
+        <button id="copyAddressBtn" class="apple-btn apple-btn-secondary" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span>Copy Details</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- IT Products & Services Grid (Bottom, Above GPR Footer) -->
+    <div class="section-title" id="products">Products & IT Services • Enquire</div>
+    <div class="category-grid">
+      <a href="https://wa.me/919842736494?text=Hi%20Avalon%20Data%20Products%2C%20I%27m%20interested%20in%20Laptops%20%26%20Notebooks." target="_blank" rel="noopener noreferrer" class="category-card">
+        <div class="cat-top-row">
+          <div class="cat-icon cat-laptop">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="12" rx="2" ry="2"></rect>
+              <line x1="2" y1="20" x2="22" y2="20"></line>
+            </svg>
+          </div>
+          <span class="cat-wa-badge">Enquire</span>
+        </div>
+        <div class="cat-title">Laptops & Notebooks</div>
+        <div class="cat-desc">Apple, HP, Dell, Lenovo, Asus, Acer</div>
+      </a>
+
+      <a href="https://wa.me/919842736494?text=Hi%20Avalon%20Data%20Products%2C%20I%27m%20interested%20in%20Desktops%20%26%20Custom%20PCs." target="_blank" rel="noopener noreferrer" class="category-card">
+        <div class="cat-top-row">
+          <div class="cat-icon cat-desktop">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+          </div>
+          <span class="cat-wa-badge">Enquire</span>
+        </div>
+        <div class="cat-title">Desktops & PCs</div>
+        <div class="cat-desc">All-in-One, gaming & office builds</div>
+      </a>
+
+      <a href="https://wa.me/919842736494?text=Hi%20Avalon%20Data%20Products%2C%20I%27m%20interested%20in%20Printers%20%26%20Scanners." target="_blank" rel="noopener noreferrer" class="category-card">
+        <div class="cat-top-row">
+          <div class="cat-icon cat-printer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+          </div>
+          <span class="cat-wa-badge">Enquire</span>
+        </div>
+        <div class="cat-title">Printers & Scanners</div>
+        <div class="cat-desc">Ink tank, laser & office MFPs</div>
+      </a>
+
+      <a href="https://wa.me/919842736494?text=Hi%20Avalon%20Data%20Products%2C%20I%27m%20interested%20in%20CCTV%20%26%20Security%20Systems." target="_blank" rel="noopener noreferrer" class="category-card">
+        <div class="cat-top-row">
+          <div class="cat-icon cat-cctv">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 7l-7 5 7 5V7z"></path>
+              <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+            </svg>
+          </div>
+          <span class="cat-wa-badge">Enquire</span>
+        </div>
+        <div class="cat-title">CCTV & Security</div>
+        <div class="cat-desc">Home & business surveillance</div>
+      </a>
+
+      <a href="https://wa.me/919842736494?text=Hi%20Avalon%20Data%20Products%2C%20I%20need%20Laptop%20/%20Printer%20Repair%20%26%20Chip-Level%20Service." target="_blank" rel="noopener noreferrer" class="category-card">
+        <div class="cat-top-row">
+          <div class="cat-icon cat-service">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+            </svg>
+          </div>
+          <span class="cat-wa-badge">Book</span>
+        </div>
+        <div class="cat-title">Repair & Service</div>
+        <div class="cat-desc">Chip-level repair & data recovery</div>
+      </a>
+
+      <a href="https://wa.me/919842736494?text=Hi%20Avalon%20Data%20Products%2C%20I%27m%20interested%20in%20SSDs%2C%20RAM%2C%20UPS%20%26%20Accessories." target="_blank" rel="noopener noreferrer" class="category-card">
+        <div class="cat-top-row">
+          <div class="cat-icon cat-storage">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+              <rect x="9" y="9" width="6" height="6"></rect>
+              <line x1="9" y1="1" x2="9" y2="4"></line>
+              <line x1="15" y1="1" x2="15" y2="4"></line>
+              <line x1="9" y1="20" x2="9" y2="23"></line>
+              <line x1="15" y1="20" x2="15" y2="23"></line>
+              <line x1="20" y1="9" x2="23" y2="9"></line>
+              <line x1="20" y1="14" x2="23" y2="14"></line>
+              <line x1="1" y1="9" x2="4" y2="9"></line>
+              <line x1="1" y1="14" x2="4" y2="14"></line>
+            </svg>
+          </div>
+          <span class="cat-wa-badge">Enquire</span>
+        </div>
+        <div class="cat-title">Storage & Accessories</div>
+        <div class="cat-desc">SSDs, RAM, UPS & networking</div>
+      </a>
+    </div>
+
+    <!-- Footer: Powered by G.P.R Offset Printers -->
+    <footer>
+      <a href="http://gprprinters.vercel.app" target="_blank" rel="noopener noreferrer" class="gpr-apple-card" title="Visit G.P.R Offset Printers">
+        <span class="gpr-powered-tag">POWERED BY</span>
+        <div class="gpr-brand-row">
+          <img src="gpr_logo_250px.png" alt="G.P.R Offset Printers Logo" class="gpr-logo">
+          <span class="gpr-brand-name">G.P.R Offset Printers, Tirunelveli</span>
+          <svg class="gpr-ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+        </div>
+      </a>
+      <span class="footer-tagline">For all your printing needs | Offset, Digital & Custom Prints | Serving World from Tirunelveli</span>
+    </footer>
+
+  </div>
+
+  <!-- Apple 3-Branch Directions Action Sheet Modal -->
+  <div class="apple-modal-backdrop" id="branchModal" role="dialog" aria-modal="true" aria-labelledby="branchModalTitle">
+    <div class="apple-action-sheet">
+      <div class="sheet-group">
+        <div class="sheet-header">
+          <div class="sheet-title" id="branchModalTitle">Get Directions</div>
+          <div class="sheet-subtitle">Which Avalon branch would you like to visit?</div>
+        </div>
+        <a href="https://maps.app.goo.gl/zDKiX9ry1qdiBr1c9" target="_blank" rel="noopener noreferrer" class="sheet-option" id="modalDirTirunelveli">
+          <div class="sheet-opt-left">
+            <span class="sheet-opt-title">Tirunelveli Branch</span>
+            <span class="sheet-opt-desc">Avalon Data Products • Tirunelveli</span>
+          </div>
+          <svg class="sheet-opt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+          </svg>
+        </a>
+        <a href="https://maps.app.goo.gl/Vu8S5HKiyAGhhWVG7" target="_blank" rel="noopener noreferrer" class="sheet-option" id="modalDirPalayamkottai">
+          <div class="sheet-opt-left">
+            <span class="sheet-opt-title">Palayamkottai Branch</span>
+            <span class="sheet-opt-desc">Avalon Data Products • Palayamkottai</span>
+          </div>
+          <svg class="sheet-opt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+          </svg>
+        </a>
+        <a href="https://maps.app.goo.gl/uqsA5D4Eu3TRTGVh7" target="_blank" rel="noopener noreferrer" class="sheet-option" id="modalDirChennai">
+          <div class="sheet-opt-left">
+            <span class="sheet-opt-title">Chennai Branch</span>
+            <span class="sheet-opt-desc">Avalon • Chennai</span>
+          </div>
+          <svg class="sheet-opt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+          </svg>
+        </a>
+      </div>
+      <button type="button" class="sheet-cancel-btn" id="branchModalCancel">Cancel</button>
+    </div>
+  </div>
+
+  <!-- Apple Toast -->
+  <div class="apple-toast" id="toastBox">
+    <svg viewBox="0 0 24 24">
+      <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+    </svg>
+    <span id="toastMsg">Notification</span>
+  </div>
+
+  <script>
+    // =========================================
+    // Theme Management (Light Default)
+    // =========================================
+    const htmlElem = document.documentElement;
+    const themeToggleBtn = document.getElementById('themeToggleBtn');
+    const themeToggleLabel = document.getElementById('themeToggleLabel');
+
+    function applyTheme(theme) {
+      htmlElem.setAttribute('data-theme', theme);
+      if (theme === 'dark') {
+        themeToggleLabel.textContent = 'Light';
+        document.querySelector('meta[name="theme-color"]').setAttribute('content', '#000000');
+      } else {
+        themeToggleLabel.textContent = 'Dark';
+        document.querySelector('meta[name="theme-color"]').setAttribute('content', '#f2f2f7');
+      }
+      localStorage.setItem('qr_bio_theme', theme);
+    }
+
+    applyTheme(localStorage.getItem('qr_bio_theme') || 'light');
+
+    themeToggleBtn.addEventListener('click', () => {
+      const next = (htmlElem.getAttribute('data-theme') || 'light') === 'light' ? 'dark' : 'light';
+      applyTheme(next);
+      showToast(next === 'dark' ? 'Dark theme enabled' : 'Light theme enabled');
+    });
+
+    // =========================================
+    // Toast Helper
+    // =========================================
+    function showToast(message) {
+      const toast = document.getElementById('toastBox');
+      document.getElementById('toastMsg').textContent = message;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2600);
+    }
+
+    // =========================================
+    // Live Store Hours Indicator (10:00 AM - 8:30 PM)
+    // =========================================
+    (function updateStoreStatus() {
+      const now = new Date();
+      const mins = now.getHours() * 60 + now.getMinutes();
+      const isOpen = mins >= (10 * 60) && mins < (20 * 60 + 30);
+      const pill = document.getElementById('storeStatusPill');
+      const dot = document.getElementById('storeStatusDot');
+      const text = document.getElementById('storeStatusText');
+
+      if (isOpen) {
+        pill.className = 'status-pill status-pill-open';
+        dot.className = 'tag-dot';
+        text.textContent = 'Open Now • 10:00 AM – 8:30 PM';
+      } else {
+        pill.className = 'status-pill status-pill-closed';
+        dot.className = 'tag-dot closed';
+        text.textContent = 'Closed • Opens 10:00 AM';
+      }
+    })();
+
+    // =========================================
+    // 3-Branch Switcher (Tirunelveli, Palayamkottai & Chennai)
+    // =========================================
+    const branches = {
+      tirunelveli: {
+        heading: 'Avalon Data Products — Tirunelveli',
+        address: 'Avalon Data Products, Tirunelveli Main Showroom, Tamil Nadu. | Phone: +91 98427 36494',
+        mapUrl: 'https://maps.app.goo.gl/zDKiX9ry1qdiBr1c9',
+        embedSrc: 'https://maps.google.com/maps?q=8.7265152,77.729105&hl=en&z=16&output=embed'
+      },
+      palayamkottai: {
+        heading: 'Avalon Data Products — Palayamkottai',
+        address: 'Avalon Data Products, Palayamkottai Branch, Tirunelveli, Tamil Nadu. | Phone: +91 98427 36494',
+        mapUrl: 'https://maps.app.goo.gl/Vu8S5HKiyAGhhWVG7',
+        embedSrc: 'https://maps.google.com/maps?q=8.697063,77.7366233&hl=en&z=16&output=embed'
+      },
+      chennai: {
+        heading: 'Avalon Data Products — Chennai',
+        address: 'Avalon Data Products, Chennai Branch, Tamil Nadu. | Phone: +91 98427 36494',
+        mapUrl: 'https://maps.app.goo.gl/uqsA5D4Eu3TRTGVh7',
+        embedSrc: 'https://maps.google.com/maps?q=12.9429049,80.1827737&hl=en&z=16&output=embed'
+      }
+    };
+
+    let currentBranch = 'tirunelveli';
+    const tabTvl = document.getElementById('tabTirunelveli');
+    const tabPaly = document.getElementById('tabPalayamkottai');
+    const tabChn = document.getElementById('tabChennai');
+
+    function selectBranch(key) {
+      currentBranch = key;
+      const b = branches[key];
+
+      tabTvl.classList.toggle('active', key === 'tirunelveli');
+      tabTvl.setAttribute('aria-selected', key === 'tirunelveli');
+      tabPaly.classList.toggle('active', key === 'palayamkottai');
+      tabPaly.setAttribute('aria-selected', key === 'palayamkottai');
+      tabChn.classList.toggle('active', key === 'chennai');
+      tabChn.setAttribute('aria-selected', key === 'chennai');
+
+      document.getElementById('branchHeading').textContent = b.heading;
+      document.getElementById('branchAddressText').textContent = b.address;
+      document.getElementById('branchMapFrame').src = b.embedSrc;
+      document.getElementById('branchOpenMapBtn').href = b.mapUrl;
+    }
+
+    tabTvl.addEventListener('click', () => selectBranch('tirunelveli'));
+    tabPaly.addEventListener('click', () => selectBranch('palayamkottai'));
+    tabChn.addEventListener('click', () => selectBranch('chennai'));
+
+    // =========================================
+    // 3-Branch Directions Action Sheet Modal
+    // =========================================
+    const branchModal = document.getElementById('branchModal');
+    const quickMapBtn = document.getElementById('quickMapBtn');
+    const branchModalCancel = document.getElementById('branchModalCancel');
+
+    quickMapBtn.addEventListener('click', () => branchModal.classList.add('open'));
+    branchModalCancel.addEventListener('click', () => branchModal.classList.remove('open'));
+    branchModal.addEventListener('click', (e) => {
+      if (e.target === branchModal) branchModal.classList.remove('open');
+    });
+    ['modalDirTirunelveli', 'modalDirPalayamkottai', 'modalDirChennai'].forEach(id => {
+      document.getElementById(id).addEventListener('click', () => branchModal.classList.remove('open'));
+    });
+
+    // =========================================
+    // Copy Branch Details Handler
+    // =========================================
+    document.getElementById('copyAddressBtn').addEventListener('click', async () => {
+      const details = branches[currentBranch].address + '\nMaps: ' + branches[currentBranch].mapUrl;
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(details);
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = details;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+        }
+        showToast('Branch details copied!');
+      } catch {
+        showToast(branches[currentBranch].heading);
+      }
+    });
+
+    // =========================================
+    // Share Profile Handler
+    // =========================================
+    document.getElementById('shareBtn').addEventListener('click', async () => {
+      const shareData = {
+        title: 'Avalon Data Products | Tirunelveli & Chennai',
+        text: 'Avalon Data Products (Trusted Name Since 1995) — Laptops, Desktops, Printers, CCTV & IT Service:',
+        url: window.location.href
+      };
+
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+        } catch (err) {
+          if (err.name !== 'AbortError') copyUrlFallback();
+        }
+      } else {
+        copyUrlFallback();
+      }
+    });
+
+    function copyUrlFallback() {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(window.location.href).then(() => showToast('Link copied to clipboard!'));
+      } else {
+        showToast('Link: ' + window.location.href);
+      }
+    }
+  </script>
+</body>
+</html>
