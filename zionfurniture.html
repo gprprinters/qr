@@ -928,6 +928,137 @@
     }
 
     .apple-toast svg { width: 16px; height: 16px; fill: #34c759; }
+
+    /* ==========================================================================
+       APPLE ACTION SHEET MODAL (Branch Directions Picker)
+       ========================================================================== */
+    .apple-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 16px 12px max(20px, env(safe-area-inset-bottom));
+      z-index: 10000;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .apple-modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .apple-action-sheet {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transform: translateY(30px);
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .apple-modal-backdrop.open .apple-action-sheet {
+      transform: translateY(0);
+    }
+
+    .sheet-group {
+      background: var(--card-hover-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      overflow: hidden;
+      backdrop-filter: blur(30px) saturate(190%);
+      -webkit-backdrop-filter: blur(30px) saturate(190%);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .sheet-header {
+      padding: 14px 16px 12px;
+      text-align: center;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .sheet-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .sheet-subtitle {
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .sheet-option {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      text-decoration: none;
+      color: var(--text-primary);
+      border-bottom: 1px solid var(--card-border);
+      transition: background 0.15s ease;
+    }
+
+    .sheet-option:last-child {
+      border-bottom: none;
+    }
+
+    .sheet-option:hover, .sheet-option:active {
+      background: rgba(200, 30, 36, 0.08);
+    }
+
+    .sheet-opt-left {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+    }
+
+    .sheet-opt-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--brand-red);
+    }
+
+    .sheet-opt-desc {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .sheet-opt-icon {
+      width: 18px;
+      height: 18px;
+      color: var(--brand-red);
+      flex-shrink: 0;
+    }
+
+    .sheet-cancel-btn {
+      width: 100%;
+      padding: 14px;
+      background: var(--card-hover-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+      cursor: pointer;
+      backdrop-filter: blur(30px) saturate(190%);
+      -webkit-backdrop-filter: blur(30px) saturate(190%);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+      transition: transform 0.15s ease;
+    }
+
+    .sheet-cancel-btn:active {
+      transform: scale(0.97);
+    }
   </style>
 </head>
 <body>
@@ -1012,14 +1143,14 @@
         <span>WhatsApp</span>
       </a>
 
-      <a href="https://maps.app.goo.gl/1RvLyggrqHN2zVs86" id="quickMapBtn" target="_blank" rel="noopener noreferrer" class="quick-widget" aria-label="Showroom Directions">
+      <button type="button" id="quickMapBtn" class="quick-widget" style="border: 1px solid var(--card-border); cursor: pointer; font-family: inherit;" aria-label="Showroom Directions">
         <div class="widget-icon-box widget-icon-nav">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
             <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
           </svg>
         </div>
-        <span>Maps</span>
-      </a>
+        <span>Directions</span>
+      </button>
 
       <a href="#categories" class="quick-widget" aria-label="Browse Categories">
         <div class="widget-icon-box widget-icon-cat">
@@ -1031,6 +1162,46 @@
           </svg>
         </div>
         <span>Products</span>
+      </a>
+    </div>
+
+    <!-- Social Media Section (Right below shortcut buttons) -->
+    <div class="section-title">Follow Us for Latest Offers</div>
+    <div class="links-group">
+      <a href="https://www.instagram.com/zionfurnitureandelectronics/?hl=en" target="_blank" rel="noopener noreferrer" class="apple-link-card">
+        <div class="apple-app-icon icon-instagram-app">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">Instagram</span>
+          <span class="link-subtitle">@zionfurnitureandelectronics • New Arrivals & Reels</span>
+        </div>
+        <div class="apple-chevron">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </a>
+
+      <a href="https://www.facebook.com/zionfurnitureandelectronics/" target="_blank" rel="noopener noreferrer" class="apple-link-card">
+        <div class="apple-app-icon icon-facebook-app">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+          </svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">Facebook Page</span>
+          <span class="link-subtitle">Zion Furniture & Electronics • Festival Deals</span>
+        </div>
+        <div class="apple-chevron">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
       </a>
     </div>
 
@@ -1125,8 +1296,62 @@
       </div>
     </div>
 
-    <!-- 1-Tap Product Categories (WhatsApp Pre-filled Enquiry) -->
-    <div class="section-title" id="categories">Tap to Enquire on WhatsApp</div>
+    <!-- Showroom Locations & Live Google Map Card -->
+    <div class="section-title">Showroom Locations & Map</div>
+    <div class="address-card">
+      <!-- Apple Segmented Branch Switcher -->
+      <div class="segmented-control" role="tablist" aria-label="Select Showroom Branch">
+        <button class="seg-btn active" id="tabTirunelveli" role="tab" aria-selected="true" type="button">Tirunelveli</button>
+        <button class="seg-btn" id="tabPalani" role="tab" aria-selected="false" type="button">Palani</button>
+      </div>
+
+      <div class="address-header">
+        <div class="address-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+        </div>
+        <div>
+          <div class="address-heading" id="branchHeading">Zion Furniture & Electronics — Tirunelveli</div>
+          <div class="address-phone-sub" id="branchPhoneLabel">Call / WhatsApp: 082202 25555</div>
+        </div>
+      </div>
+
+      <div class="address-body-en" id="branchAddressText">
+        No. 744A/1, Tiruchendur Main Road, Rahmath Nagar, Palayamkottai, Tirunelveli, Tamil Nadu 627011.
+      </div>
+
+      <div class="map-embed-container">
+        <iframe
+          id="branchMapFrame"
+          title="Zion Furniture and Electronics Location Map"
+          src="https://maps.google.com/maps?q=8.71869,77.7588764&hl=en&z=16&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <div class="address-actions">
+        <a href="https://maps.app.goo.gl/3YpdCSiv7DYdkhXS9" id="branchOpenMapBtn" target="_blank" rel="noopener noreferrer" class="apple-btn apple-btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+          </svg>
+          <span>Open in Maps</span>
+        </a>
+        <button id="copyAddressBtn" class="apple-btn apple-btn-secondary" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span>Copy Address</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 1-Tap Product Categories (Moved above GPR Brand Footer) -->
+    <div class="section-title" id="categories">Our Products • Tap to Enquire</div>
     <div class="category-grid">
       <a href="https://wa.me/918220225555?text=Hi%20Zion%20Furniture%2C%20I%27m%20interested%20in%20Sofas%20%26%20Living%20Room%20furniture." data-wa-topic="Sofas & Living Room furniture" target="_blank" rel="noopener noreferrer" class="category-card wa-cat-link">
         <div class="cat-top-row">
@@ -1223,100 +1448,6 @@
       </a>
     </div>
 
-    <!-- Social Media Section -->
-    <div class="section-title">Follow Us for Latest Offers</div>
-    <div class="links-group">
-      <a href="https://www.instagram.com/zionfurnitureandelectronics/?hl=en" target="_blank" rel="noopener noreferrer" class="apple-link-card">
-        <div class="apple-app-icon icon-instagram-app">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-          </svg>
-        </div>
-        <div class="link-info">
-          <span class="link-title">Instagram</span>
-          <span class="link-subtitle">@zionfurnitureandelectronics • New Arrivals & Reels</span>
-        </div>
-        <div class="apple-chevron">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="9 18 15 12 9 6"></polyline>
-          </svg>
-        </div>
-      </a>
-
-      <a href="https://www.facebook.com/zionfurnitureandelectronics/" target="_blank" rel="noopener noreferrer" class="apple-link-card">
-        <div class="apple-app-icon icon-facebook-app">
-          <svg viewBox="0 0 24 24" fill="currentColor">
-            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
-          </svg>
-        </div>
-        <div class="link-info">
-          <span class="link-title">Facebook Page</span>
-          <span class="link-subtitle">Zion Furniture & Electronics • Festival Deals</span>
-        </div>
-        <div class="apple-chevron">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="9 18 15 12 9 6"></polyline>
-          </svg>
-        </div>
-      </a>
-    </div>
-
-    <!-- Showroom Locations & Live Google Map Card -->
-    <div class="section-title">Showroom Locations & Map</div>
-    <div class="address-card">
-      <!-- Apple Segmented Branch Switcher -->
-      <div class="segmented-control" role="tablist" aria-label="Select Showroom Branch">
-        <button class="seg-btn active" id="tabTirunelveli" role="tab" aria-selected="true" type="button">Tirunelveli</button>
-        <button class="seg-btn" id="tabPalani" role="tab" aria-selected="false" type="button">Palani</button>
-      </div>
-
-      <div class="address-header">
-        <div class="address-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-            <circle cx="12" cy="10" r="3"></circle>
-          </svg>
-        </div>
-        <div>
-          <div class="address-heading" id="branchHeading">Zion Furniture & Electronics — Tirunelveli</div>
-          <div class="address-phone-sub" id="branchPhoneLabel">Call / WhatsApp: 082202 25555</div>
-        </div>
-      </div>
-
-      <div class="address-body-en" id="branchAddressText">
-        No. 744A/1, Tiruchendur Main Road, Rahmath Nagar, Palayamkottai, Tirunelveli, Tamil Nadu 627011.
-      </div>
-
-      <div class="map-embed-container">
-        <iframe
-          id="branchMapFrame"
-          title="Zion Furniture and Electronics Location Map"
-          src="https://maps.google.com/maps?q=Zion+Furniture+and+Electronics,+8.71869,77.7588764&t=&z=16&ie=UTF8&iwloc=&output=embed"
-          allowfullscreen=""
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade">
-        </iframe>
-      </div>
-
-      <div class="address-actions">
-        <a href="https://maps.app.goo.gl/1RvLyggrqHN2zVs86" id="branchOpenMapBtn" target="_blank" rel="noopener noreferrer" class="apple-btn apple-btn-primary">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
-          </svg>
-          <span>Open in Maps</span>
-        </a>
-        <button id="copyAddressBtn" class="apple-btn apple-btn-secondary" type="button">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-          </svg>
-          <span>Copy Address</span>
-        </button>
-      </div>
-    </div>
-
     <!-- Footer: Powered by G.P.R Offset Printers -->
     <footer>
       <a href="http://gprprinters.vercel.app" target="_blank" rel="noopener noreferrer" class="gpr-apple-card" title="Visit G.P.R Offset Printers">
@@ -1334,6 +1465,37 @@
       <span class="footer-tagline">For all your printing needs | Offset, Digital & Custom Prints | Serving World from Tirunelveli</span>
     </footer>
 
+  </div>
+
+  <!-- Apple Branch Directions Action Sheet Modal -->
+  <div class="apple-modal-backdrop" id="branchModal" role="dialog" aria-modal="true" aria-labelledby="branchModalTitle">
+    <div class="apple-action-sheet">
+      <div class="sheet-group">
+        <div class="sheet-header">
+          <div class="sheet-title" id="branchModalTitle">Get Directions</div>
+          <div class="sheet-subtitle">Which showroom branch would you like to visit?</div>
+        </div>
+        <a href="https://maps.app.goo.gl/3YpdCSiv7DYdkhXS9" target="_blank" rel="noopener noreferrer" class="sheet-option" id="modalDirTirunelveli">
+          <div class="sheet-opt-left">
+            <span class="sheet-opt-title">Tirunelveli Showroom</span>
+            <span class="sheet-opt-desc">Tiruchendur Main Rd, Palayamkottai</span>
+          </div>
+          <svg class="sheet-opt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+          </svg>
+        </a>
+        <a href="https://maps.app.goo.gl/KgktPywRmjjvUbqi9" target="_blank" rel="noopener noreferrer" class="sheet-option" id="modalDirPalani">
+          <div class="sheet-opt-left">
+            <span class="sheet-opt-title">Palani Showroom</span>
+            <span class="sheet-opt-desc">Laxmipuram, Sivagiripatti, Palani</span>
+          </div>
+          <svg class="sheet-opt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+          </svg>
+        </a>
+      </div>
+      <button type="button" class="sheet-cancel-btn" id="branchModalCancel">Cancel</button>
+    </div>
   </div>
 
   <!-- Apple Toast -->
@@ -1414,8 +1576,8 @@
         phoneTel: 'tel:+918220225555',
         waNum: '918220225555',
         address: 'No. 744A/1, Tiruchendur Main Road, Rahmath Nagar, Palayamkottai, Tirunelveli, Tamil Nadu 627011.',
-        mapUrl: 'https://maps.app.goo.gl/1RvLyggrqHN2zVs86',
-        embedSrc: 'https://maps.google.com/maps?q=Zion+Furniture+and+Electronics,+8.71869,77.7588764&t=&z=16&ie=UTF8&iwloc=&output=embed'
+        mapUrl: 'https://maps.app.goo.gl/3YpdCSiv7DYdkhXS9',
+        embedSrc: 'https://maps.google.com/maps?q=8.71869,77.7588764&hl=en&z=16&output=embed'
       },
       palani: {
         heading: 'Zion Furniture & Electronics — Palani',
@@ -1423,8 +1585,8 @@
         phoneTel: 'tel:+919787299508',
         waNum: '919787299508',
         address: 'CGXG+7WC, Laxmipuram, Palani, Sivagiripatti, Tamil Nadu 624601.',
-        mapUrl: 'https://maps.app.goo.gl/or78Gw8vB9FugrseA',
-        embedSrc: 'https://maps.google.com/maps?q=Zion+Furniture,+10.4481973,77.5272771&t=&z=16&ie=UTF8&iwloc=&output=embed'
+        mapUrl: 'https://maps.app.goo.gl/KgktPywRmjjvUbqi9',
+        embedSrc: 'https://maps.google.com/maps?q=10.4481973,77.5272771&hl=en&z=16&output=embed'
       }
     };
 
@@ -1450,7 +1612,6 @@
       // Sync quick actions and category WhatsApp links to active branch
       document.getElementById('quickCallBtn').href = b.phoneTel;
       document.getElementById('quickWaBtn').href = `https://wa.me/${b.waNum}?text=${encodeURIComponent('Hi Zion Furniture & Electronics (' + (key === 'tirunelveli' ? 'Tirunelveli' : 'Palani') + '), I would like to enquire about products.')}`;
-      document.getElementById('quickMapBtn').href = b.mapUrl;
 
       document.querySelectorAll('.wa-cat-link').forEach(el => {
         const topic = el.getAttribute('data-wa-topic');
@@ -1460,6 +1621,32 @@
 
     tabTirunelveli.addEventListener('click', () => selectBranch('tirunelveli'));
     tabPalani.addEventListener('click', () => selectBranch('palani'));
+
+    // =========================================
+    // Branch Directions Action Sheet Modal
+    // =========================================
+    const branchModal = document.getElementById('branchModal');
+    const quickMapBtn = document.getElementById('quickMapBtn');
+    const branchModalCancel = document.getElementById('branchModalCancel');
+
+    quickMapBtn.addEventListener('click', () => {
+      branchModal.classList.add('open');
+    });
+
+    branchModalCancel.addEventListener('click', () => {
+      branchModal.classList.remove('open');
+    });
+
+    branchModal.addEventListener('click', (e) => {
+      if (e.target === branchModal) branchModal.classList.remove('open');
+    });
+
+    document.getElementById('modalDirTirunelveli').addEventListener('click', () => {
+      branchModal.classList.remove('open');
+    });
+    document.getElementById('modalDirPalani').addEventListener('click', () => {
+      branchModal.classList.remove('open');
+    });
 
     // =========================================
     // Copy Address Handler
